@@ -73,18 +73,36 @@ Amazon US 上能点名的可微波不锈钢品牌至少 12 个：Bentgo MicroSte
 
 先把不该动的东西标出来：一盒从备料、烹饪、冷藏、复热到上桌不用换碗，少洗一个碗；无塑无异味、不染色、防摔、可叠放、密封不漏；60 天免费试用加退货免运费。这些是产品立得住的地方，改版不能顺手改没了。
 
-差评来自 [Kickstarter 评论区](https://www.kickstarter.com/projects/misenkitchen/misenware/comments?lang=fr)、[项目更新帖评论](https://www.kickstarter.com/projects/misenkitchen/misenware/posts/4752697?lang=zh)、[中国时报转 Threads 讨论](https://www.chinatimes.com/cn/realtimenews/20260810003607-260405)、[Amazon Cuitisan 评论](https://www.amazon.com/CUITISAN-RECTANGLE-CONTAINER-WATERPROOF-DISHWASHER/dp/B081JYHQVN) 和 [丁香医生实测](https://dxy.com/article/202490)，还有后来补查的 bentgo.com 官网评论与 Prudent Reviews 跌落测试。
+之前我只摘了十几条评论做判断，心里没底。这次把 [Kickstarter 评论区](https://www.kickstarter.com/projects/misenkitchen/misenware/comments) 点「加载更多」一直点到底，抓下来 **1,154 条带唯一锚点的评论**（页面标签写「留言 1,408」，能展开并带评论链接的是 1,154 条；其中用户 650 条、Misen 官方回复 504 条，主评 451、回复 703，时间从 2026-06-22 到 12-14）。原始 JSON 和 CSV 一并放在仓库里，谁都能重数一遍。650 条用户评论按主题打标，一条可落多个标签，数出来是这样：
+
+| 主题（650 条用户评论，多标签） | 命中 | 占比 | 里头明确在抱怨或提需求的 |
+|---|---|---|---|
+| 正面使用体验 | 109 | 16.8% | — |
+| 微波功率、加热性能与烫手 | 79 | 12.2% | 42 |
+| 运费税费与早鸟价争议 | 75 | 11.5% | 64 |
+| 盖件密封与气孔破损 | 71 | 10.9% | 24 |
+| 规格尺寸与品类扩展 | 57 | 8.8% | 36 |
+| 强制问卷与 AI 客服 | 56 | 8.6% | 56 |
+| 物流追踪、延迟与错发漏发 | 55 | 8.5% | 43 |
+| 材质安全与耐用疑虑 | 37 | 5.7% | 27 |
+| 嵌套卡死与难分离 | 11 | 1.7% | 10 |
+
+这张表让我改了两处判断。一是运力和问卷这类「跟产品本身无关」的事，在真实口碑里占的比重比我想的高得多，先前那份报告几乎没提；二是嵌套卡死只有 11 条，量不大，但里面有划伤手指、掰断木勺、官方拒赔，严重度得按 P0 算。
+
+其他差评的出处还包括[项目更新帖评论](https://www.kickstarter.com/projects/misenkitchen/misenware/posts/4752697?lang=zh)、[中国时报转 Threads 讨论](https://www.chinatimes.com/cn/realtimenews/20260810003607-260405)、[Amazon Cuitisan 评论](https://www.amazon.com/CUITISAN-RECTANGLE-CONTAINER-WATERPROOF-DISHWASHER/dp/B081JYHQVN)、[丁香医生实测](https://dxy.com/article/202490)，以及后来补查的 bentgo.com 官网评论与 Prudent Reviews 跌落测试。
 
 | 优先级 | 用户到底骂了什么 | 我会怎么改 |
 |---|---|---|
-| P0 | 复热慢、上热下冷。Aaron Gonzalez 说「3 倍时间仍冷/温」，Rachel「not nearly as useful in the microwave」改放炉灶；Threads 集中吐槽平台式微波炉热不了；Cuitisan Amazon 1★ 写 "Uneven heating"；Bentgo 官网差评「top boiling lava hot, bottom frigid」，客服只能让中途搅拌、静置 1–2 分钟 | 浅宽几何，深度 ≤5cm、宽 ≥ 深 2.5 倍，放弃同 footprint 不同高度；大圆角配厚壁低反射边；可微波盖加排气阀；公布 900/1000/1100/1200W × 转盘/平台式的实测曲线，把官方 +75% 的体验压到 ≤+25% |
-| P0 | 盖子和气孔失效。Gerardo Renta「第一次洗后盖子气孔周围开裂」，spongefile「盖子略小，需先开气孔压平再关」；Cuitisan PChome 评「盖起来要很用力」；Bentgo 差评「盖子难撬」；Misen 硅胶圈残留蒜味 | 加厚铂金硅胶一体框、可拆气孔塞与可拆密封圈、一键泄压（参考 Prepara LIFT）、防错装导向；单卖替换盖和密封圈，把最大的差评直接做成复购 SKU |
-| P0 | 凹陷之后不敢微波、售后摩擦。Misen FAQ 写明严重凹陷须停用微波；Prudent Reviews 22 英尺跌落让盒体凹陷、玻璃盖碎；KS 多条无 tracking、丢件、分批发货、客服复制粘贴模板 | 1.0–1.2mm 304/316 加抗凹加强边；EPE 模塑内托和跌落测试；提供全硅胶盖版本或备用盖避开碎玻璃；「凹陷即免费换新」写进页面，不等客服解释 |
-| P1 | 件数话术误导。Katrina Stacie 直接点名「标 6-piece，实际只有 3 盒 + 3 盖」 | 主标按盒数不按件数，套装页写「3 Containers + 3 Lids」，商品标题和主图都别含糊 |
-| P1 | 耐酸、耐盐边界和「Everything-safe」打架。Misen 自述高酸高盐不宜长期存放，不粘需预热加油 | 内胆升 316L；页面诚实写「可短时加热，酸渍勿久存」，别给自己埋虚假宣传的雷 |
-| P2 | 侧面看不到内容、金属加热烫手（The Kitchn）；Prudent Reviews 实测部分食物比玻璃慢 | 保留透明盖和内刻刻度，加外贴可擦写标签区；配硅胶防烫提手当配件 SKU |
+| P0 | 嵌套卡死、开箱掰不开。Brittany Hill「中号两个黏在一起拉不开」；Jarret「 freezer 法也没用，怎么退款」；Tim Chen 更狠，照官方办法分开时「掰断两把木勺、划破手指」，Misen 回话说这不算产品缺陷，让继续冻；Fiona Walker 担心柜子里叠起来以后更糟 | 这锅一半在结构一半在包装。 nesting 锥度留 0.5–1mm 脱模斜度加底部微型通气槽，别让两个盒口形成真空；盒与盒之间改硬质纸卡或波浪隔片，不用容易被压实吸住的薄棉纸；装箱前做「冷冻 24h + 徒手分离」抽检；政策上写死：开箱分不开一律免费补发，不要求用户自己撬 |
+| P0 | 复热慢、上热下冷、功率不兼容、还烫手。Aaron Gonzalez「3 倍时间里面还是冷的或温的」；Taryn Young 家里和公司微波炉都用不了，抱怨只测了 1000–1100W；Michelle Fannon 买了才发现自己 1200W 不能用，Charlotte Harris 是 1700W、Don Magier 1.7kW；Ryan White 说 1200W 低火档也「热得没完」；Steven Cheng 800W 下两个大盒**打火**；Amanda M 想要一个硅胶防烫套，「里面没热透，盒子烫得拿不住」；Rachel Hinkley 干脆改放炉灶 | 浅宽几何（深度 ≤5cm、宽 ≥ 深 2.5 倍），放弃同 footprint 不同高度；把 700 / 900 / 1000 / 1100 / 1200W × 转盘/平台式 × 低火档的升温与火花实测矩阵全套公开，不藏 FAQ 里；标配可拆硅胶防烫提手，而不是当配件卖；盒身激光刻「Microwave Safe / max 1100W」；凹陷后一律停用并免费换新，别让用户自己判断「凹到什么程度会打火」 |
+| P0 | 盖子和气孔失效、侧放漏液。Gerardo Renta「第一次洗完气孔周围就裂」；Carol Lee 发现玻璃气孔崩口、碎片扎进硅胶塞，只能退货；John Jäger Larsen 说大中小盖全压不严、边会翘；McWetty 每个盖子都微微抬起；飞行机组 Matt Nguyen 装进随身包侧放，「全都漏了或开了」，只能拿橡皮筋捆；Brian Sadwin 嫌开了盖打不开，说「没说明书，你们觉得理所当然的未必是」 | 气孔改成可拆硅胶塞 + 加厚玻璃环，取消孔边薄壁；盖框加导向凸筋，开合方向在盒身和盖子上各压一个箭头，随箱一张图示卡；侧放场景加可选侧扣/锁扣；单卖替换盖、密封圈、气孔塞和彩色盖——这条在评论里被问了至少五次，是最现成的复购 SKU |
+| P0 | 强制 22 题问卷和 AI 模板回复。7 月 31 日那天集中爆发，Jason、Dennis H、Elias、Adam M 都在骂「不填完 22 道题就拿不到已经付钱的产品」，Raphael Ulysses 直接引 Kickstarter 隐私政策说超范围收集；有人故意乱填「毁掉你们的市场调研」，有人说「不填就退款」是在绑架；Noah Lesgold、Adam M、Raphael 还指出同一分钟刷出一堆 AI 腔模板回复 | 履约只收地址、电话、税费所需信息，问卷另发邮件且完全可选，拿 30 天试用或配件券做激励；客服别拿统一话术复读，按问题类型给具体答案，超时升级真人。这条对新进入者反而是明牌：干净的兑换流程本身就能当卖点写 |
+| P0 | 国际运费、VAT 和早鸟价被吃掉。A 说算上 $20 运费后早鸟价和官网打折一样；德国 dune 算完运费加 VAT「跟产品本身差不多贵」，Michael Meyer 18 件套 $228 再加约 $170 运费；David White 在澳洲运费比整套还高；加拿大 Val Darsy 报 $94；Robin Bennett「$104 的产品，$105 的运费关税」；还有人被 22 题问卷卡住时才发现要二次付款 | 商品页和广告落地页前置 DDP 到手价（含税含运），别等 Pledge Manager 再揭底；按主力市场做区域仓或本地 3PL，先打北美一地，不碰澳欧小包裹直邮；设置包邮门槛，把运费从「惊喜」变「明账」 |
+| P0 | 物流黑盒与错发漏发。Emal Rasoul 到 12 月还没收到；Eric Topor 的标签打了近一个月没动；Anthony Long 从 7 月卡在 "preparing for shipment"；Iztok Zver 系统显示签收但人没拿到；Kevin Brock 订 3 小 3 中 3 大，收到 3 中 6 大；Jeffrey 中号包裹里装的是大号；Akash Patel 少一个硅胶塞；Alex Senetcky 只收到一半；Nathaniel 改了地址还寄旧地址 | 这批不是产品线问题，是履约算力没跟上订单量。首轮只放能按期交付的 SKU 和区域，发货节奏按批次公开到周；每箱放扫码核验卡，错漏件凭卡号免举证补发；地址修改设明确截止时间 |
+| P1 | 件数话术与规格缺口。Tim Thomas 提醒「18-piece 是 9 盒 + 9 盖，不是 18 个盒」；Natalia 说找不到实际尺寸；Russell Glover 要 4×3×2 英寸的 XS（「最小的对我都太大」），Tom Byrnes 和 Laura Zembiec Baker 要浅宽 XL 当烤盘，Brendan Kennedy 要 8/16/32oz deli 盒，Ryan Musser 要备餐分隔盒；Adam Beeman 卷边会不会积水生锈；LL、Alex、Michele Thomas 追着问番茄酱这类酸性食物能不能放 | 主标按「盒数」不按「件数」，标题主图写「9 Containers + 9 Lids」；尺寸表做成首屏可查的数字表而非图片；XS 与浅宽 XL 做第二轮扩品，沿用浅宽快热主轴；详情页把酸性食物、卷边清洁、400 系电磁炉兼容（Jacob Davis 提的）一次说清，别让客服逐条答疑 |
+| P2 | 正面反馈里不能丢的东西。Will 用了一个月「密封不漏、很扎实」；Tom Byrnes 说内刻刻度和密封手感是加分项；Lynn Burgess 喜欢「嘶」一声的密封反馈；Jennifer D 一整架塑料盒换成半架；Tim Thomas 把通用盖和自嵌套列为最喜欢的两点 | 改浅宽、改盖件时，通用盖和自嵌套的便利要尽量保住；内壁刻度、密封压合声、可叠放省空间这三样别动。真要扩 XS/XL，可以按「一套一盖径」另开系列，别为通用盖牺牲快热 |
 
-还有两条边界必须印在详情页，不能藏：官方不建议长期存放柠檬汁等酸性食物；1200W 以上微波炉禁用。谁回避这两条，退货和合规风险就由谁扛。
+还有两条边界必须印在详情页，不能藏：官方不建议长期存放柠檬汁等酸性食物；1200W 以上微波炉禁用。谁回避这两条，退货和合规风险就由谁扛。至于前面说「替换盖是最现成的复购 SKU」，1,154 条评论里从 6 月 23 日第一句问 replacement lids 到 11 月 6 日还在问单卖彩盖，跨度四个多月，这个需求不是个别现象。
 
 ## 还没查实的部分
 
@@ -100,7 +118,8 @@ Amazon US 上能点名的可微波不锈钢品牌至少 12 个：Bentgo MicroSte
 
 ## 主要出处
 
-- [Kickstarter 项目页](https://www.kickstarter.com/projects/misenkitchen/misenware/description) / [FAQ](https://www.kickstarter.com/projects/misenkitchen/misenware/faqs) / [评论区](https://www.kickstarter.com/projects/misenkitchen/misenware/comments?lang=fr) / [Community](https://www.kickstarter.com/projects/misenkitchen/misenware/community?lang=zh-CN)
+- [Kickstarter 项目页](https://www.kickstarter.com/projects/misenkitchen/misenware/description) / [FAQ](https://www.kickstarter.com/projects/misenkitchen/misenware/faqs) / [评论区](https://www.kickstarter.com/projects/misenkitchen/misenware/comments) / [Community](https://www.kickstarter.com/projects/misenkitchen/misenware/community?lang=zh-CN)
+- 评论区全量抓取原始数据：`data/ks_comments_raw.json`、`data/ks_comments_raw.csv`（1,154 条，字段含评论锚点 ID、作者、发起人标识、Unix 时间、主评/回复、正文）与 `data/ks_topic_analysis.json`（主题命中与典型原文）。抓取方式：本机 Chrome 逐页点开「加载更多」至按钮消失，按 `a.comment-link` 锚点去重，1,154 条与页面锚点数一致；页面标签的「留言 1,408」包含未能展开或已折叠的条目，未计入样本，不臆补。
 - [DataHorizzon 家用储存容器](https://datahorizzonresearch.com/home-food-storage-containers-market-76474) / [Emergen 食品储存容器](https://www.emergenresearch.com/cn/industry-report/global-food-storage-container-market) / [Towards Packaging 密封容器](https://www.towardspackaging.com/insights/airtight-containers-market) / [Future Market Report 不锈钢食品容器](https://www.futuremarketreport.com/zh-CN/industry-report/stainless-steel-container-for-food-market) / [ZipDo 品类统计](https://zipdo.co/food-storage-industry-statistics)
 - [The Filter / Guardian 实测清单](https://www.uk002.com/note/2624264) / [CommerceGeek misen.com 技术栈](https://commercegeek.com/stores/misen.com) / [中国时报（Threads 讨论）](https://www.chinatimes.com/cn/realtimenews/20260810003607-260405) / [丁香医生实测](https://dxy.com/article/202490)
 - [Cuitisan Amazon listing](https://www.amazon.com/CUITISAN-RECTANGLE-CONTAINER-WATERPROOF-DISHWASHER/dp/B081JYHQVN) / [Essential Utensil 经销页](https://www.essentialutensil.au/collections/cuitisan) / [品牌方舟](https://www.brandark.com/t/8LB9mzUO) / [GadgetLabs 规格摘录](https://www.gadget-labs.com/jyfx/6531.html) / [CrowdWatch 规格摘录](https://crowdwatch.tw/?p=62647)
