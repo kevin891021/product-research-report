@@ -1,0 +1,2471 @@
+{
+ "I_正面使用体验": {
+  "hit": 109,
+  "issue": 0,
+  "examples": []
+ },
+ "E_物流追踪与错发漏发": {
+  "hit": 55,
+  "issue": 43,
+  "examples": [
+   {
+    "date": "2026-12-13",
+    "author": "Emal Rasoul",
+    "reply": false,
+    "issue": true,
+    "text": "I still haven't received mine ...",
+    "id": "Comment-48605721"
+   },
+   {
+    "date": "2026-12-05",
+    "author": "rob banes",
+    "reply": true,
+    "issue": true,
+    "text": "Same still no tracking",
+    "id": "Comment-48562458"
+   },
+   {
+    "date": "2026-12-01",
+    "author": "Raymond Rene",
+    "reply": false,
+    "issue": true,
+    "text": "We’re in December and I still have no tracking!",
+    "id": "Comment-48539182"
+   },
+   {
+    "date": "2026-11-18",
+    "author": "Daphne Beutler",
+    "reply": false,
+    "issue": true,
+    "text": "Hello! I haven't received my order or any shipping details.",
+    "id": "Comment-48465948"
+   },
+   {
+    "date": "2026-11-20",
+    "author": "Daphne Beutler",
+    "reply": true,
+    "issue": true,
+    "text": "Do you see that the package has been sitting still for a week and was deemed undeliverable for some reason? When can I expect delivery?",
+    "id": "Comment-48474637"
+   },
+   {
+    "date": "2026-11-18",
+    "author": "Christine Wrobel",
+    "reply": false,
+    "issue": true,
+    "text": "Hi! I have not received my order. Is it possible to get shipping details? Thank you!",
+    "id": "Comment-48464804"
+   },
+   {
+    "date": "2026-11-18",
+    "author": "Leib Sutcher",
+    "reply": false,
+    "issue": true,
+    "text": "Hi there, I still have not received my order. Anyway to get shipping details or an update? Thank you! Excited for it to arrive.",
+    "id": "Comment-48461699"
+   },
+   {
+    "date": "2026-11-10",
+    "author": "Hannah Paul",
+    "reply": false,
+    "issue": true,
+    "text": "Hi, I never received a shipping notification can you please help? Thanks",
+    "id": "Comment-48411222"
+   },
+   {
+    "date": "2026-11-09",
+    "author": "Iztok Zver",
+    "reply": false,
+    "issue": true,
+    "text": "Hi. I received an email that my order #1656344 was successfully delivered a few days ago (4th of November), but it never arrived. I checked the supposed time of arrival (13:45) and no one was at home at the time to receive it. Still, when I check the tracking of shipment it says the same thing - that it was delivered.",
+    "id": "Comment-48401321"
+   },
+   {
+    "date": "2026-11-08",
+    "author": "Kasey Carter",
+    "reply": false,
+    "issue": true,
+    "text": "Hoping to receive items, eventually. Sent from Virginia on Oct 31sr to Salt Lake, Then Texas, then Tennessee,…I’m in North Carolina. Delivery date has changed 4 times.",
+    "id": "Comment-48400206"
+   },
+   {
+    "date": "2026-11-05",
+    "author": "Kevin Brock",
+    "reply": false,
+    "issue": true,
+    "text": "I got my shipment, but instead of 3xsmall, 3xmed, & 3xlarge it was 3xmed & 6xlarge. Contacted help at misen dot com, but haven't heard back. Was that the right address for order errors?",
+    "id": "Comment-48380225"
+   },
+   {
+    "date": "2026-11-03",
+    "author": "Craig Homer",
+    "reply": false,
+    "issue": true,
+    "text": "Never saw a shipping notification, but they arrived today. Very nice!",
+    "id": "Comment-48367383"
+   },
+   {
+    "date": "2026-11-03",
+    "author": "Akash Patel",
+    "reply": false,
+    "issue": true,
+    "text": "hi misen, one of my lids was missing the silicon plug sadly, rest of the set intact and very nice!",
+    "id": "Comment-48366039"
+   },
+   {
+    "date": "2026-11-03",
+    "author": "Eric Topor",
+    "reply": false,
+    "issue": true,
+    "text": "Hello. Sorry not trying to be a pain, but curious on status. I see my order has been at \"shipping label created\" for almost a month now.",
+    "id": "Comment-48364103"
+   },
+   {
+    "date": "2026-11-02",
+    "author": "Anthony Long",
+    "reply": false,
+    "issue": true,
+    "text": "I reached out through the main website support earlier and was directed to check the order status page, but my status has been stuck on \"preparing for shipment\" since July. With the initial 30-day fulfillment window now behind us, I’m hoping to get a clearer update on where things stand for backers in my batch.",
+    "id": "Comment-48359022"
+   },
+   {
+    "date": "2026-10-31",
+    "author": "chris",
+    "reply": false,
+    "issue": true,
+    "text": "are orders still going out? Haven't received any updates or emails",
+    "id": "Comment-48348243"
+   },
+   {
+    "date": "2026-10-31",
+    "author": "David C",
+    "reply": false,
+    "issue": true,
+    "text": "Hi still no update, I would like to know when mine ships :(",
+    "id": "Comment-48347443"
+   },
+   {
+    "date": "2026-10-29",
+    "author": "Benjamin Jenkin",
+    "reply": false,
+    "issue": true,
+    "text": "Just a heads up for anyone considering emailing the support address Misen has shared.",
+    "id": "Comment-48337947"
+   },
+   {
+    "date": "2026-10-27",
+    "author": "jonathan hurtado",
+    "reply": false,
+    "issue": true,
+    "text": "Hello, my package was supposed to be delivered this week, but i just got notified that it’s undeliverable because it got damaged. What do i do to resolve this??",
+    "id": "Comment-48315438"
+   },
+   {
+    "date": "2026-10-26",
+    "author": "Leon Real",
+    "reply": false,
+    "issue": true,
+    "text": "Still nothing. Even after paying your exorbitant shipping fee. I'm due away on 25th November until next year. I need these before I leave as I won't have anyone to accept delivery.",
+    "id": "Comment-48313890"
+   },
+   {
+    "date": "2026-10-23",
+    "author": "Patty",
+    "reply": true,
+    "issue": true,
+    "text": "There is no tracking info on misen",
+    "id": "Comment-48299947"
+   },
+   {
+    "date": "2026-10-23",
+    "author": "Triston Fuel",
+    "reply": false,
+    "issue": true,
+    "text": "These are FANTASTIC!! It did take a bit to figure out how to get the lid on, but when I thought about, opening the vent made sense and was easy from that point. Be VERY careful when microwaving as the container gets very hot. Use a towel to grab from the microwave. Very weird microwaving metal, still not used to that, but no issues at all.",
+    "id": "Comment-48293877"
+   },
+   {
+    "date": "2026-10-22",
+    "author": "Richard Chen",
+    "reply": false,
+    "issue": true,
+    "text": "Update on shipping? It’s been two weeks and still no movement in nj.",
+    "id": "Comment-48289648"
+   },
+   {
+    "date": "2026-10-22",
+    "author": "Alex Senetcky",
+    "reply": false,
+    "issue": true,
+    "text": "Got my stuff yesterday and it seems great so far - but I only received half of my order. Are the addons being shipped separately at a later date?",
+    "id": "Comment-48287241"
+   },
+   {
+    "date": "2026-10-21",
+    "author": "Noah",
+    "reply": false,
+    "issue": true,
+    "text": "Hello. Where can we find tracking number?",
+    "id": "Comment-48278949"
+   },
+   {
+    "date": "2026-10-18",
+    "author": "Dave Fason",
+    "reply": false,
+    "issue": true,
+    "text": "Hi there, I have not received any shipping confirmation and still have yet to see them. Anything else I should check?",
+    "id": "Comment-48261832"
+   },
+   {
+    "date": "2026-10-18",
+    "author": "David",
+    "reply": false,
+    "issue": true,
+    "text": "Incomplete address. Please contact us from ontrac shipment, I was supposed to receive them today and did not.",
+    "id": "Comment-48260518"
+   },
+   {
+    "date": "2026-10-18",
+    "author": "David",
+    "reply": true,
+    "issue": true,
+    "text": "My address is correct and I tried to get in touch with th4 shipper",
+    "id": "Comment-48260519"
+   },
+   {
+    "date": "2026-10-17",
+    "author": "Nathaniel",
+    "reply": false,
+    "issue": true,
+    "text": "Updated my address in the pledge manager but Misen still shipped to my old address 💀",
+    "id": "Comment-48256615"
+   },
+   {
+    "date": "2026-10-17",
+    "author": "Elise",
+    "reply": false,
+    "issue": true,
+    "text": "I don’t read my emails so I didn’t see the backerkit so you’re telling me that my $178 pledge becomes a bonus to you all? Kickstarter has my address. Haven’t moved. WTF? And by the way, I have about $3k of Misen products in my house and I recommend to everyone. But I will not buy more and I won’t recommend. This is f-ed up!",
+    "id": "Comment-48253438"
+   },
+   {
+    "date": "2026-10-16",
+    "author": "James Lee",
+    "reply": false,
+    "issue": true,
+    "text": "hi. see comments that others have received. but I haven't even seen my tracking info. please lmk. tks",
+    "id": "Comment-48245531"
+   },
+   {
+    "date": "2026-10-12",
+    "author": "Shawn55",
+    "reply": false,
+    "issue": true,
+    "text": "Where can I find the tracking information?",
+    "id": "Comment-48221282"
+   },
+   {
+    "date": "2026-10-07",
+    "author": "Mitchell McCleary",
+    "reply": false,
+    "issue": true,
+    "text": "Hey Misen! I apologize for the inconvenience but we are moving at the end of the month. It happened very unexpectedly. Is there a way to change the address on my order case it does not arrive by the 31st? I totally understand if not. Just trying to think of the best solution for the situation.",
+    "id": "Comment-48188205"
+   },
+   {
+    "date": "2026-10-04",
+    "author": "Gae Weber",
+    "reply": false,
+    "issue": true,
+    "text": "I am moving and will be out of my current address by 12 October. I need to give you my new address.",
+    "id": "Comment-48173712"
+   },
+   {
+    "date": "2026-09-23",
+    "author": "Adit Shah",
+    "reply": false,
+    "issue": true,
+    "text": "I also just received the confirmation email for my address, and I'm genuinely excited to get my hands on the product. I've been talking it up to anyone who'll listen!",
+    "id": "Comment-48100364"
+   },
+   {
+    "date": "2026-09-22",
+    "author": "Tim Thomas",
+    "reply": false,
+    "issue": true,
+    "text": "Got an email to confirm my mailing address before it's locked. That sounds like good news, maybe these will be shipped early? I'm oddly really looking forward to what is a boring product for most people. :-)",
+    "id": "Comment-48094669"
+   },
+   {
+    "date": "2026-09-18",
+    "author": "Helen",
+    "reply": false,
+    "issue": true,
+    "text": "How do I change my shipping address? I will be moving in October.",
+    "id": "Comment-48071027"
+   },
+   {
+    "date": "2026-09-08",
+    "author": "yammy",
+    "reply": false,
+    "issue": true,
+    "text": "Hi! I’d like to change my shipping address; however I am unable to message you guys because it says my email isn’t verified but it is 🤷🏻‍♀️",
+    "id": "Comment-48008978"
+   },
+   {
+    "date": "2026-09-07",
+    "author": "svandyke",
+    "reply": false,
+    "issue": true,
+    "text": "Sorry if I'm overlooking it, but how do I change the shipping address that I put when I completed the pledge form?",
+    "id": "Comment-48006216"
+   },
+   {
+    "date": "2026-07-30",
+    "author": "Shaun S",
+    "reply": false,
+    "issue": true,
+    "text": "I backed two of the 18 piece set at the early pricing realized I don’t really need it so soon, does anyone want mine at cost? I’ll set the kickstarter shipping address to yours.",
+    "id": "Comment-47772226"
+   },
+   {
+    "date": "2026-06-25",
+    "author": "Dylan",
+    "reply": false,
+    "issue": true,
+    "text": "Can anyone share the estimated shipping cost for the 18 piece set to a US address is? Kickstarter loves to insist I'm a Canadian and I can never figure out how to fix it..",
+    "id": "Comment-47567818"
+   },
+   {
+    "date": "2026-06-24",
+    "author": "Ray Buechler",
+    "reply": true,
+    "issue": true,
+    "text": "Check the update they put out yesterday. It addresses your question about your microwave.",
+    "id": "Comment-47565006"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Robert Porter",
+    "reply": false,
+    "issue": true,
+    "text": "Your shipping costs are nuts. I've backed for now, will cancel if that's not addressed.",
+    "id": "Comment-47553530"
+   }
+  ]
+ },
+ "C_盖件密封与气孔破损": {
+  "hit": 71,
+  "issue": 24,
+  "examples": [
+   {
+    "date": "2026-12-09",
+    "author": "Will",
+    "reply": false,
+    "issue": true,
+    "text": "Wasn't sure if I really wanted to back these before but i don't regret. Been using these containers extensively, all the sizes. Seals great with no drip or leaks. Heavy duty.",
+    "id": "Comment-48580419"
+   },
+   {
+    "date": "2026-11-16",
+    "author": "Gerardo Renta",
+    "reply": false,
+    "issue": true,
+    "text": "Lids are cracking around vents after the first wash. Disappointing quality for lids.",
+    "id": "Comment-48445078"
+   },
+   {
+    "date": "2026-11-06",
+    "author": "McWetty",
+    "reply": false,
+    "issue": true,
+    "text": "I really like my set, but I have an issue that I'm wondering if it's more widespread. The lids won't stay down and tight. Every single container causes the lids to slightly lift and I'm not convinced the seal stays is tight. Anyone else seeing this? I already reached out to support so hopefully it's just a me-problem.",
+    "id": "Comment-48384306"
+   },
+   {
+    "date": "2026-11-04",
+    "author": "Carol Lee",
+    "reply": false,
+    "issue": true,
+    "text": "I was able to separate the large containers by just tugging on each corner in a round a few times. The lids are so cool, it was so satisfying hearing that hiss of air when it seals. Kept some cookies fresh in a large container. Went to use a 2nd one for leftovers...and then noticed the vent hole in the glass was chipped/scratched. Proceeded to check the lids in the other sets (got all 3 sizes) and they had damaged lids too, with one there was a chip/shard sticking out a little bit and actually cut into the silicone stopper. Ultimately I decided to process as a return since there is no option to just replace some lids, and also just worried that the same thing is going to happen again in a replacement set. Hopefully the kinks get worked out in the future with QC, though not sure I'll be able to bring myself to get them at retail down the line. Return process was easy though, so top notch CS as usual. It really is a neat product though otherwise.",
+    "id": "Comment-48373499"
+   },
+   {
+    "date": "2026-11-03",
+    "author": "Akash Patel",
+    "reply": false,
+    "issue": true,
+    "text": "hi misen, one of my lids was missing the silicon plug sadly, rest of the set intact and very nice!",
+    "id": "Comment-48366039"
+   },
+   {
+    "date": "2026-10-27",
+    "author": "Lynn Burgess",
+    "reply": false,
+    "issue": true,
+    "text": "Received my 18 piece set today and unboxed everything. It took a bit of effort to separate the pans because of the packaging but not too difficult. Everything looks good. I really like the design of the lids. Just pull up the stopper and push down the lid to form a good seal and push down the stopper. No fuss with trying to get the lip of the lid around the edge of the pan. These are going to be nice. 932 degrees in the oven! I wouldn’t trust my oven over 500.",
+    "id": "Comment-48317179"
+   },
+   {
+    "date": "2026-10-24",
+    "author": "Matt Nguyen",
+    "reply": false,
+    "issue": true,
+    "text": "As a flight crew and use these containers on the job. Because they sometimes have to lie sideways in overhead bins, a leakproof seal matters a lot. Mine have all leaked or come open, so I've had to use a rubber band aroundthe containers. Would you consider adding a side clip or locking latch? I think it would make this a much stronger product for travelers.",
+    "id": "Comment-48302890"
+   },
+   {
+    "date": "2026-10-24",
+    "author": "Matt Nguyen",
+    "reply": true,
+    "issue": true,
+    "text": "\"The lid was closed, but because it travels in a food bag and shifts around all day, I suspect the movement is causing the leak. I think it would be fine if it stayed in one place.\"",
+    "id": "Comment-48305202"
+   },
+   {
+    "date": "2026-10-23",
+    "author": "Tom Byrnes",
+    "reply": false,
+    "issue": true,
+    "text": "I received my order a few days ago and they have been great so far. Still running them through their paces but so far they have exceeded my expectations. I love how tight the containers seal and the measuring lines on the inside are a nice touch. I wish there was an XL size! I already got rid of my old plastic storage containers and appreciate the extra space in my cabinets.",
+    "id": "Comment-48297666"
+   },
+   {
+    "date": "2026-10-22",
+    "author": "Jennifer D",
+    "reply": false,
+    "issue": true,
+    "text": "I received mine and so far they’re great. A bit heavier than I expected, but they work very well and I’ve been able to replace a full shelf of storage containers with a half shelf of these. My only disappointment is that they’re now offering three different color lids.",
+    "id": "Comment-48293549"
+   },
+   {
+    "date": "2026-10-22",
+    "author": "John Jäger Larsen",
+    "reply": false,
+    "issue": true,
+    "text": "Got my set, but pretty disappointed that none of the lids can close properly. Surprised none else writes about this, as I doubt I'm the only one when I got this issue with all both large and medium ones (didn't try small yet). When I put the lid on, the sides simply just curl back up and loosen the lid; regardless of how much effort I put into it. :/",
+    "id": "Comment-48285733"
+   },
+   {
+    "date": "2026-10-21",
+    "author": "robotsheepboy",
+    "reply": false,
+    "issue": true,
+    "text": "One of my lids arrived damaged, I've got photos, can you let me know how to proceed",
+    "id": "Comment-48276329"
+   },
+   {
+    "date": "2026-10-16",
+    "author": "Brian Sadwin",
+    "reply": false,
+    "issue": true,
+    "text": "What is the secret to be able to open the containers once the lids are on. So far I am very disappointed if I can't find an easier way to open the lids once they are sealed. Right now they are worthless to me. Very disappointed.",
+    "id": "Comment-48247896"
+   },
+   {
+    "date": "2026-10-12",
+    "author": "Fiona Walker",
+    "reply": false,
+    "issue": true,
+    "text": "Just opening up my Misenwate and I love the heavy duty quality, but wow, are they difficult to get apart! Even with the packing tissue paper between the units they are firmly stuck and I’m worried it will be even harder to get them apart once they are stacked without paper in our cabinets!",
+    "id": "Comment-48221275"
+   },
+   {
+    "date": "2026-10-11",
+    "author": "Domenick",
+    "reply": false,
+    "issue": true,
+    "text": "Received mine today. They seem great. The only question I have is around the lid, which seems off. I may have missed it but didn’t see it anywhere, is the idea that the vent should be opened and then the lid placed on and the vent pushed down to seal it? If I try to put them on with the vent down, they just feel like they fit not quite right.",
+    "id": "Comment-48213595"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Roshan",
+    "reply": false,
+    "issue": true,
+    "text": "(currently weighing my hate of searching for the right size lid for chipped glass containers vs. €150 in shipping and VAT on top of the product cost)",
+    "id": "Comment-47778791"
+   },
+   {
+    "date": "2026-07-24",
+    "author": "Gaurav",
+    "reply": false,
+    "issue": true,
+    "text": "Please consider offering replacement standalone bottoms and lids in the future. It's so frustrating not to be able to buy replacements if something breaks and being forced to buy both together.",
+    "id": "Comment-47739437"
+   },
+   {
+    "date": "2026-07-19",
+    "author": "Erik",
+    "reply": false,
+    "issue": true,
+    "text": "I’m still hoping optional lids with a vacuum seal port/valve/whatever will be offered",
+    "id": "Comment-47706033"
+   },
+   {
+    "date": "2026-07-04",
+    "author": "Joran",
+    "reply": false,
+    "issue": true,
+    "text": "I saw another comment mentioning the option of making smaller containers and wanted to add something to that; I understand the ones from this project were made in such a way that all lids fit all container sizes, but in that case you could make another smaller set of three different sizes but with like half the size of the lids from this campaign. That way it's pretty clear whether you're grabbing a large or a small lid and it probably shouldn't be that hard to grab the right size for the container you want to close :)",
+    "id": "Comment-47620625"
+   },
+   {
+    "date": "2026-06-26",
+    "author": "Lindsay",
+    "reply": false,
+    "issue": true,
+    "text": "I’m curious why these are supposed to be leak proof but aren’t airtight. Why did your team not try to also get an airtight seal during product development?",
+    "id": "Comment-47576245"
+   },
+   {
+    "date": "2026-06-24",
+    "author": "Andrew Nguyen",
+    "reply": false,
+    "issue": true,
+    "text": "What happens if this is dropped, chipped, or scratched, etc.? Can newly formed dents, or \"sharp\" edges make it no longer microwave safe?",
+    "id": "Comment-47561404"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Ryan White",
+    "reply": false,
+    "issue": true,
+    "text": "Backed for the whole set! Been a huge Misen fan for a while now. One question, the only thing I assume that might wear out on these is the flanges on the lid. Will you offer replacement lids later on down the road? Thanks in advance.",
+    "id": "Comment-47556118"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Tom M.",
+    "reply": true,
+    "issue": true,
+    "text": "Awesome. If we lose the lid and it wasn't damaged, how would that be handled?",
+    "id": "Comment-47552696"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Matt B",
+    "reply": true,
+    "issue": true,
+    "text": "I'm afraid to say that broken lids might not be a result of manufacturing defects, but using lids as drums and the like, so it would be nice if you eventually offer a lid replacement 2 pack or something similar in case of accidental breakage. Just an idea.",
+    "id": "Comment-47552671"
+   }
+  ]
+ },
+ "B_微波功率与加热性能": {
+  "hit": 79,
+  "issue": 42,
+  "examples": [
+   {
+    "date": "2026-12-03",
+    "author": "Aaron Gonzalez",
+    "reply": false,
+    "issue": true,
+    "text": "I have read multiple comments about how hot the Tupperware is after being in the microwave but I also noticed the contents inside are very cold or warm even after triple the time in the microwave versus a normal bowl, even if the lid is on with vent open.",
+    "id": "Comment-48550623"
+   },
+   {
+    "date": "2026-12-07",
+    "author": "Aaron Gonzalez",
+    "reply": true,
+    "issue": true,
+    "text": "I had a 900 watt microwave that I need tk replace due to not functioning electrical pad, maybe not related",
+    "id": "Comment-48569537"
+   },
+   {
+    "date": "2026-11-30",
+    "author": "Debra",
+    "reply": false,
+    "issue": true,
+    "text": "Can you please explain why it is safe to use the container on a grill (presumably both gas and charcoal) but it is not recommended to use on a gas stove?",
+    "id": "Comment-48528254"
+   },
+   {
+    "date": "2026-11-29",
+    "author": "Amanda M",
+    "reply": false,
+    "issue": true,
+    "text": "I’ve been using my son for the last several weeks, but one major thing I hope can be added to it at some point is some kind of silicone holster or something that you can put on it before putting it in the microwave, because at this point, it’s too hot to touch after microwaving, which makes it very difficult to use 😅 honestly, I miss my Littonware, where I could have it in the microwave with boiling hot insides and be perfectly cool to the touch at all times.",
+    "id": "Comment-48525440"
+   },
+   {
+    "date": "2026-11-14",
+    "author": "Rachel Hinkley",
+    "reply": false,
+    "issue": true,
+    "text": "After receiving my order a while ago, I am happy to report I’ve used these every day I’ve had them! They’re not nearly as useful in the microwave, but I find sticking them on my stove burner to heat up is simple and just fine. I love that I can go from prep to eating out of them so easily and that they’re dishwasher safe on the lower rack (though I try to leave the lids on the upper rack). I can’t wait for more colors beyond the red and black to get added. I’m particularly keen to see pink and green come out. I’ve started using my old plastic Tupperware to give away things at potlucks and not bother getting them back. Yay!",
+    "id": "Comment-48440627"
+   },
+   {
+    "date": "2026-11-09",
+    "author": "Taryn Young",
+    "reply": false,
+    "issue": true,
+    "text": "I’m disappointed that I cannot use my Misenware in my microwave at home or the microwaves at work. The primary reason I backed this project was to have food containers that could be safely heated using whatever is most method is readily available. It seems shortsighted to only test this product on 1000-1100kW microwaves and not even have guidance on how one might use with other microwaves aside from “we don’t recommend because we haven’t tested it.” I’m sorely disappointed.",
+    "id": "Comment-48401761"
+   },
+   {
+    "date": "2026-11-06",
+    "author": "Michael Becker",
+    "reply": false,
+    "issue": true,
+    "text": "So I have had my storage containers for a week and I am in love with them. I have not used them in the microwave yet. My wife did and there were no problems so far. Now her’s was an older microwave at work, not like our convection microwave at home so this works great so far.",
+    "id": "Comment-48387592"
+   },
+   {
+    "date": "2026-11-04",
+    "author": "Michelle Fannon",
+    "reply": false,
+    "issue": true,
+    "text": "I received my order and was unhappily surprised to find out that Misenware can NOT go in my 1200-watt microwave. I looked back at the campaign and didn't see anything about this limitation of 1100 watts. But now I see that it was specified in the FAQs, which I didn't read. Lesson learned, I suppose.",
+    "id": "Comment-48371567"
+   },
+   {
+    "date": "2026-10-30",
+    "author": "Charlotte Harris",
+    "reply": false,
+    "issue": true,
+    "text": "I am sad to learn that I cannot use this in my microwave as the wattage on my microwave is 1700. 😭",
+    "id": "Comment-48342224"
+   },
+   {
+    "date": "2026-10-27",
+    "author": "Roxanne",
+    "reply": false,
+    "issue": true,
+    "text": "I got mine yesterday and put it in the microwave today. I was so scared 🫣 but nothing blew up!",
+    "id": "Comment-48315641"
+   },
+   {
+    "date": "2026-10-23",
+    "author": "Triston Fuel",
+    "reply": false,
+    "issue": true,
+    "text": "These are FANTASTIC!! It did take a bit to figure out how to get the lid on, but when I thought about, opening the vent made sense and was easy from that point. Be VERY careful when microwaving as the container gets very hot. Use a towel to grab from the microwave. Very weird microwaving metal, still not used to that, but no issues at all.",
+    "id": "Comment-48293877"
+   },
+   {
+    "date": "2026-10-23",
+    "author": "LL",
+    "reply": false,
+    "issue": true,
+    "text": "What about a power inverter microwaves? When set to a lower power, they actually lower their power instead of running full power on-and-off like a regular microwave. So would a 1200 watt power inverter microwave run at 50-80 percent power be okay?",
+    "id": "Comment-48293820"
+   },
+   {
+    "date": "2026-10-22",
+    "author": "Ryan White",
+    "reply": false,
+    "issue": true,
+    "text": "So this is 100% my fault, but I didn’t realize that my seemingly anemic microwave was 1200watts. I just never would have guessed, it takes forever to heat anything. SO… I was wondering if any further testing had been done. Again, no worries, 100% my fault. The containers seem great, I just would love to be able to use them for brief periods in my microwave but I’m ok dishing food onto plates first if not.",
+    "id": "Comment-48290708"
+   },
+   {
+    "date": "2026-10-22",
+    "author": "CL",
+    "reply": false,
+    "issue": true,
+    "text": "just realize my microwave is 1200 watt.",
+    "id": "Comment-48289567"
+   },
+   {
+    "date": "2026-10-19",
+    "author": "Steven Cheng",
+    "reply": false,
+    "issue": true,
+    "text": "I received mine. One of the large ones had a slight dent in it. I've tested 2 large ones and they sparked in the microwave. My microwave is rated at 800 watts.",
+    "id": "Comment-48263257"
+   },
+   {
+    "date": "2026-10-16",
+    "author": "Brian Sadwin",
+    "reply": true,
+    "issue": true,
+    "text": "I had the vent closed. An I suppose to close the lid with vent open or closed. You should have sent instructions if it makes a difference. What seems common knowledge to you may not seem common knowledge to everybody.",
+    "id": "Comment-48252208"
+   },
+   {
+    "date": "2026-10-12",
+    "author": "Gabe Nicklaus",
+    "reply": false,
+    "issue": true,
+    "text": "Just got mine and already started using them (after washing and drying first). As another backer mentioned, it seems like the vent needs to be opened, lid pushed down, then vent closed in order for the lid to fit properly and create that “seal” around the container",
+    "id": "Comment-48217163"
+   },
+   {
+    "date": "2026-10-11",
+    "author": "Domenick",
+    "reply": false,
+    "issue": true,
+    "text": "Received mine today. They seem great. The only question I have is around the lid, which seems off. I may have missed it but didn’t see it anywhere, is the idea that the vent should be opened and then the lid placed on and the vent pushed down to seal it? If I try to put them on with the vent down, they just feel like they fit not quite right.",
+    "id": "Comment-48213595"
+   },
+   {
+    "date": "2026-08-02",
+    "author": "Dan H.",
+    "reply": true,
+    "issue": true,
+    "text": "I shared the same feedback and got roughly the same response from Misen. The survey may not be useful to them because I suspect there were many people who did as I did and simply clicked boxes to get through it. An optional survey is reasonable, or provide some incentive to complete such an extensive market research survey.",
+    "id": "Comment-47788584"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "PAUL STRATTON",
+    "reply": false,
+    "issue": true,
+    "text": "I signed up for a product. I was not aware that I would be forced to do a Marketing Campaign for you. I should be compensated for do your Research for your future products.",
+    "id": "Comment-47780255"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Jason",
+    "reply": false,
+    "issue": true,
+    "text": "22 survey questions that must be answered before the pledge can be completed is really annoying. I bet many people would be happy to donate their time to help the company, but, for me, goodwill has been lost by holding the pledge hostage and forcing me to complete market research in order to get the products.",
+    "id": "Comment-47778687"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Adam M",
+    "reply": false,
+    "issue": true,
+    "text": "Genuinely excited about this product, but 22 questions of market research is outrageous. I get that some of this is to inform roadmap, but you’re asking us for feedback before we’ve even gotten to use the product.",
+    "id": "Comment-47778557"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Dennis H",
+    "reply": false,
+    "issue": true,
+    "text": "WTF holding our cookware hostage unless we fill out your 22 question marketing survey is BS. Pay for your own research; don't force us to spend time doing it.",
+    "id": "Comment-47778303"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Adam M",
+    "reply": true,
+    "issue": true,
+    "text": "Genuinely excited about this product, but 22 questions of market research is outrageous. I get that some of this is to inform roadmap, but you’re asking us for feedback before we’ve even gotten to use the product.",
+    "id": "Comment-47778556"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Raphael Ulysses",
+    "reply": true,
+    "issue": true,
+    "text": "@Misen this is actually against Kickstarters privacy policy, you are only allowed to request information required for fulfilling the project, asking superfluous market research details is not required and against kickstarter policy. Quote from kickstarter",
+    "id": "Comment-47778652"
+   },
+   {
+    "date": "2026-07-23",
+    "author": "Kelly Gann",
+    "reply": true,
+    "issue": true,
+    "text": "Right? 69 y/o here, can't wait to throw one in the microwave in front of my wife just to see her reaction.",
+    "id": "Comment-47735657"
+   },
+   {
+    "date": "2026-07-19",
+    "author": "Joshua and Lynn Timari",
+    "reply": false,
+    "issue": true,
+    "text": "Just a comment that may help some folks with the microwave questions. You have to look closely at the various modes. Some microwaves do multiple things. For example, my microwave uses 1000W for standard operation. There is an air fry option that uses 1750W (which I'd never use with the Misenware), and a further convection mode as well that has a higher wattage (but uses an electric oven style heater for that mode rather than microwaves).",
+    "id": "Comment-47705547"
+   },
+   {
+    "date": "2026-07-17",
+    "author": "Second Guess",
+    "reply": false,
+    "issue": true,
+    "text": "When would be know about your testing results for microwaves with output more than 1100 Watts if it is safe to use or not.",
+    "id": "Comment-47696138"
+   },
+   {
+    "date": "2026-07-17",
+    "author": "Don Magier",
+    "reply": false,
+    "issue": true,
+    "text": "My microwave is labeled as 1.7kw. Does this mean the Misen metal storage containers are not safe to use in my microwave?",
+    "id": "Comment-47695656"
+   },
+   {
+    "date": "2026-07-13",
+    "author": "Kelvin Chong",
+    "reply": false,
+    "issue": true,
+    "text": "Hi. I am curious and concerned. Misenware may be safe when used exactly within its tested conditions, but stainless steel still reflects microwave energy rather than allowing it to pass freely through the vessel. In a glass or porcelain container, microwave energy can approach the food through the bottom, sides and top. In a steel container, most energy must reach the food through the open or glass-covered top. Heat then spreads through the food by conduction and, in liquids, convection. That means: Soup, curry, sauce and other moist foods should perform reasonably well, especially when stirred. Shallow portions should perform better than deep ones. Dense foods such as rice, lasagne, mashed potato or a thick frozen block are more likely to develop hot upper areas and a cooler bottom or centre. Reheating may take longer than in glass, and stirring becomes more important. Which ultimately suggest that 10mins can be quite prohibitive for certain foods and be inconvenient. So the metal container may be microwave-safe without being microwave-optimal. Do you have any testers in YouTube has reviewed the Misenware?",
+    "id": "Comment-47669887"
+   },
+   {
+    "date": "2026-07-09",
+    "author": "Aaliya",
+    "reply": false,
+    "issue": true,
+    "text": "Hi, I'm not sure if this has been asked/answered. How hot do the tubs get when in the microwave? Like, do you need a towel or does the food just get hot?",
+    "id": "Comment-47648106"
+   },
+   {
+    "date": "2026-07-07",
+    "author": "Gary",
+    "reply": false,
+    "issue": true,
+    "text": "I note in your answer to the question of whether the microwave we use needs a turntable, is that it doesn't. However, that would mean that it will be sitting on the metal \"floor\" of the microwave compartment. Is this still acceptable? Or, do we need to separate it with some item; and if so what materials could that be?",
+    "id": "Comment-47636341"
+   },
+   {
+    "date": "2026-07-02",
+    "author": "john",
+    "reply": false,
+    "issue": true,
+    "text": "Is the product safe in a microwave that does not have a turn table?",
+    "id": "Comment-47612404"
+   },
+   {
+    "date": "2026-07-01",
+    "author": "Jaredbsn",
+    "reply": false,
+    "issue": true,
+    "text": "1200W microwaves? I have a 1200w inverter microwave. Is it ok at lower power levels?",
+    "id": "Comment-47601333"
+   },
+   {
+    "date": "2026-06-24",
+    "author": "Ray Buechler",
+    "reply": true,
+    "issue": true,
+    "text": "Check the update they put out yesterday. It addresses your question about your microwave.",
+    "id": "Comment-47565006"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Truman Clark McCasland",
+    "reply": false,
+    "issue": true,
+    "text": "For some reason, my microwave is 1200W.",
+    "id": "Comment-47559241"
+   },
+   {
+    "date": "2026-06-30",
+    "author": "Kelvin Chong",
+    "reply": true,
+    "issue": true,
+    "text": "I cook rice in the microwave after full wattage for 6mins and thenuse the simmer function, low wattage below 300W, for 15 mins. This limitation is concerning and inconvenient. Please advise.",
+    "id": "Comment-47596009"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Jasmine Shymko",
+    "reply": false,
+    "issue": true,
+    "text": "i have a question about the microwave - the faq says not to use it on top of a metal rack, is that correct? I have an over the range combination microwave/oven/air fryer, it does not have a turntable but comes with a metal rack. Does that mean i would not be able to use these with the microwave function but only with bake functions? Just curious, want to make sure i dont ruin them",
+    "id": "Comment-47555229"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Val Darsy",
+    "reply": false,
+    "issue": true,
+    "text": "OMG!!! Shipping is nonsense!!! 94$ in Canada!!! For stacking product??? This is almost impossible? Could you please offer a slower shipping option? I never paid that much for big parcels from Kickstarter or anywhere else!!!",
+    "id": "Comment-47554531"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Jason Dunn",
+    "reply": true,
+    "issue": true,
+    "text": "I wasn't aware of the Urban Green brand before now, so this is very interesting to compare given the high shipping cost of the Misen products. 🤔 They seem very similar, if not identical, including the microwave-safe option.",
+    "id": "Comment-47553120"
+   },
+   {
+    "date": "2026-06-22",
+    "author": "Dana Visser",
+    "reply": false,
+    "issue": true,
+    "text": "I’ve read the FAQ on microwave cooking. What happens if you exceed the 10 min for a 1000 watt microwave or 5 min for an 1100 watt microwave? Also, what is going to happen with a 1200 watt microwave - why won’t that work? Hoping for real answers here and not a non-answer response.",
+    "id": "Comment-47551602"
+   },
+   {
+    "date": "2026-06-22",
+    "author": "Sarah Fortner",
+    "reply": true,
+    "issue": true,
+    "text": "I also would like to know this! I have a 1200w microwave. 😔",
+    "id": "Comment-47552201"
+   }
+  ]
+ },
+ "H_材质安全与耐用疑虑": {
+  "hit": 37,
+  "issue": 27,
+  "examples": [
+   {
+    "date": "2026-11-30",
+    "author": "Debra",
+    "reply": false,
+    "issue": true,
+    "text": "Can you please explain why it is safe to use the container on a grill (presumably both gas and charcoal) but it is not recommended to use on a gas stove?",
+    "id": "Comment-48528254"
+   },
+   {
+    "date": "2026-11-21",
+    "author": "spongefile",
+    "reply": true,
+    "issue": true,
+    "text": "Yes hang on, why can’t I microwave at a lower wattage even if the oven could theoretically go higher?",
+    "id": "Comment-48483329"
+   },
+   {
+    "date": "2026-10-27",
+    "author": "Lynn Burgess",
+    "reply": false,
+    "issue": true,
+    "text": "Received my 18 piece set today and unboxed everything. It took a bit of effort to separate the pans because of the packaging but not too difficult. Everything looks good. I really like the design of the lids. Just pull up the stopper and push down the lid to form a good seal and push down the stopper. No fuss with trying to get the lip of the lid around the edge of the pan. These are going to be nice. 932 degrees in the oven! I wouldn’t trust my oven over 500.",
+    "id": "Comment-48317179"
+   },
+   {
+    "date": "2026-10-20",
+    "author": "Mark Schaffner",
+    "reply": false,
+    "issue": true,
+    "text": "Received my order on Sunday. Used them to bring food in to work the past couple of days. Used one in the microwave last night to test, no issues. Used that same container to cook a sort of crustless quiche in the oven, let it cool, threw it in the fridge, then brought it in to work and used it in the microwave, no issues with any of it.",
+    "id": "Comment-48275212"
+   },
+   {
+    "date": "2026-10-20",
+    "author": "karen clark",
+    "reply": false,
+    "issue": true,
+    "text": "Just got mine in! In process of unpacking and glad for the freezer tip. Will check for dents in case it happened (outer box looked dented/squished a wee bit). So far they look amazing and well built!",
+    "id": "Comment-48269943"
+   },
+   {
+    "date": "2026-10-19",
+    "author": "Steven Cheng",
+    "reply": false,
+    "issue": true,
+    "text": "I received mine. One of the large ones had a slight dent in it. I've tested 2 large ones and they sparked in the microwave. My microwave is rated at 800 watts.",
+    "id": "Comment-48263257"
+   },
+   {
+    "date": "2026-10-17",
+    "author": "LL",
+    "reply": false,
+    "issue": true,
+    "text": "Got mine and they look great. I used them with some pasta I just made. But now I'm reading that you shouldn't store acidic foods like tomato sauce in stainless steel. Is that the case for misenware?",
+    "id": "Comment-48257183"
+   },
+   {
+    "date": "2026-10-16",
+    "author": "Brian",
+    "reply": false,
+    "issue": true,
+    "text": "I also had issues taking apart the small steel containers. They also seem to collect fingerprints easily but they seemed to have passed the microwave test as I was skeptical about this. So far the weight of all them in one box kinda of gave me the feeling they were premium containers.",
+    "id": "Comment-48247955"
+   },
+   {
+    "date": "2026-10-14",
+    "author": "Adam Beeman",
+    "reply": false,
+    "issue": true,
+    "text": "Received and they are beautiful, can't wait to start using. There is one rather peculiar design choice though. The rolled over edges on the top of the stainless containers - won't this simply be a trap for moisture and eventual rust?",
+    "id": "Comment-48229397"
+   },
+   {
+    "date": "2026-09-23",
+    "author": "Leon Real",
+    "reply": false,
+    "issue": true,
+    "text": "I'm due to go on a 7 week holiday from November 20th onwards. I need to know with absolute peace of mind and certainty whether these will be delivered to me IN UK before that time. I have untrustworthy people in my neighborhood and I can't risk delivery during my absence. Please confirm if it will be with us by October for UK backers.",
+    "id": "Comment-48101496"
+   },
+   {
+    "date": "2026-08-11",
+    "author": "Marc-André Paquin",
+    "reply": false,
+    "issue": true,
+    "text": "I have to admit I'm very frustrated with the shipping costs; they amount is almost the same as the pledge itself. We should have been better informed about such a high shipping cost. if I was known, I wouldn't have participated.",
+    "id": "Comment-47842621"
+   },
+   {
+    "date": "2026-08-02",
+    "author": "Barry Johnson",
+    "reply": false,
+    "issue": true,
+    "text": "Absolutely obnoxious survey. If you want to do an independent marketing survey, fine, blast it out. The fact that I needed to deal with all of it just to provide shipping information for a product for which I have already paid is absurd. Hopefully will remember this in the future before I click \"Back now\" on another one of your campaigns.",
+    "id": "Comment-47791767"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Adam M",
+    "reply": true,
+    "issue": true,
+    "text": "@Misen you keep providing the carbon nonstick as an example, but you're asking these questions at precisely the wrong time during the campaign. It's too late to make major design changes for the products that will be delivered, and it's too early to see (since none of us have the product in our hands yet) whether there are changes that would make the product more effective in day-to-day use. This excuse just doesn't hold water.",
+    "id": "Comment-47783811"
+   },
+   {
+    "date": "2026-08-01",
+    "author": "blyth",
+    "reply": true,
+    "issue": true,
+    "text": "@Misen, I've seen this use and care info comment more than once so far, and that's absolutely ridiculous. If I say I won't ever use it in the microwave, or the oven, or whatever situation, you won't tell me how that works? No, you supposedly have tested all these items, since you claim it's capable of this, so you send it to everyone, and make it available FAQ on your page. I don't want specialized instructions right now, because I have no idea exactly how I'll be using this, and to think this is at all normal or good is truly out of step with reality.",
+    "id": "Comment-47785128"
+   },
+   {
+    "date": "2026-07-24",
+    "author": "Gaurav",
+    "reply": false,
+    "issue": true,
+    "text": "Please consider offering replacement standalone bottoms and lids in the future. It's so frustrating not to be able to buy replacements if something breaks and being forced to buy both together.",
+    "id": "Comment-47739437"
+   },
+   {
+    "date": "2026-07-19",
+    "author": "Joshua and Lynn Timari",
+    "reply": false,
+    "issue": true,
+    "text": "Just a comment that may help some folks with the microwave questions. You have to look closely at the various modes. Some microwaves do multiple things. For example, my microwave uses 1000W for standard operation. There is an air fry option that uses 1750W (which I'd never use with the Misenware), and a further convection mode as well that has a higher wattage (but uses an electric oven style heater for that mode rather than microwaves).",
+    "id": "Comment-47705547"
+   },
+   {
+    "date": "2026-07-02",
+    "author": "Steven Cheng",
+    "reply": false,
+    "issue": true,
+    "text": "If these fall and get dented, would they still be microwave safe?",
+    "id": "Comment-47609641"
+   },
+   {
+    "date": "2026-07-03",
+    "author": "Morten L",
+    "reply": true,
+    "issue": true,
+    "text": "I didn’t even get notified about the project - only today by accident…",
+    "id": "Comment-47618925"
+   },
+   {
+    "date": "2026-07-01",
+    "author": "Michele Thomas",
+    "reply": false,
+    "issue": true,
+    "text": "Have you tested your stainless formulation with acidic and salty contents? Stainless does not perform well with those types of ingredients. Can you share your test results and how or what you tested with?",
+    "id": "Comment-47601249"
+   },
+   {
+    "date": "2026-06-25",
+    "author": "Alex",
+    "reply": false,
+    "issue": true,
+    "text": "Would it be ok to store something acidic in these like tomato sauce? I’ve read that stainless steel can alter the flavor and the acidity could damage the metal over time",
+    "id": "Comment-47567150"
+   },
+   {
+    "date": "2026-06-24",
+    "author": "Andrew Nguyen",
+    "reply": false,
+    "issue": true,
+    "text": "What happens if this is dropped, chipped, or scratched, etc.? Can newly formed dents, or \"sharp\" edges make it no longer microwave safe?",
+    "id": "Comment-47561404"
+   },
+   {
+    "date": "2026-07-24",
+    "author": "Abby Braunsdorf",
+    "reply": true,
+    "issue": true,
+    "text": "I currently use Rubbermaid containers that are about half a gallon for serving food and holding leftovers. If I could replace them with something like this, I could reheat in the toaster oven instead of just the microwave and maybe wouldn't consume so much microplastic. I'm going to try these, but being half as wide and tall seems like it won't work as well.",
+    "id": "Comment-47738576"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Jasmine Shymko",
+    "reply": false,
+    "issue": true,
+    "text": "i have a question about the microwave - the faq says not to use it on top of a metal rack, is that correct? I have an over the range combination microwave/oven/air fryer, it does not have a turntable but comes with a metal rack. Does that mean i would not be able to use these with the microwave function but only with bake functions? Just curious, want to make sure i dont ruin them",
+    "id": "Comment-47555229"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Jason Dunn",
+    "reply": true,
+    "issue": true,
+    "text": "I wasn't aware of the Urban Green brand before now, so this is very interesting to compare given the high shipping cost of the Misen products. 🤔 They seem very similar, if not identical, including the microwave-safe option.",
+    "id": "Comment-47553120"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Matt B",
+    "reply": true,
+    "issue": true,
+    "text": "I'm afraid to say that broken lids might not be a result of manufacturing defects, but using lids as drums and the like, so it would be nice if you eventually offer a lid replacement 2 pack or something similar in case of accidental breakage. Just an idea.",
+    "id": "Comment-47552671"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Mystakill",
+    "reply": false,
+    "issue": true,
+    "text": "Given that these containers are made with stainless steel, how prone are they to rusting?",
+    "id": "Comment-47552505"
+   },
+   {
+    "date": "2026-06-22",
+    "author": "stephen rott",
+    "reply": false,
+    "issue": true,
+    "text": "Are these safe for acidic foods or soups?",
+    "id": "Comment-47552002"
+   }
+  ]
+ },
+ "G_规格尺寸与品类扩展": {
+  "hit": 57,
+  "issue": 36,
+  "examples": [
+   {
+    "date": "2026-11-29",
+    "author": "Amanda M",
+    "reply": false,
+    "issue": true,
+    "text": "I’ve been using my son for the last several weeks, but one major thing I hope can be added to it at some point is some kind of silicone holster or something that you can put on it before putting it in the microwave, because at this point, it’s too hot to touch after microwaving, which makes it very difficult to use 😅 honestly, I miss my Littonware, where I could have it in the microwave with boiling hot insides and be perfectly cool to the touch at all times.",
+    "id": "Comment-48525440"
+   },
+   {
+    "date": "2026-11-14",
+    "author": "Rachel Hinkley",
+    "reply": false,
+    "issue": true,
+    "text": "After receiving my order a while ago, I am happy to report I’ve used these every day I’ve had them! They’re not nearly as useful in the microwave, but I find sticking them on my stove burner to heat up is simple and just fine. I love that I can go from prep to eating out of them so easily and that they’re dishwasher safe on the lower rack (though I try to leave the lids on the upper rack). I can’t wait for more colors beyond the red and black to get added. I’m particularly keen to see pink and green come out. I’ve started using my old plastic Tupperware to give away things at potlucks and not bother getting them back. Yay!",
+    "id": "Comment-48440627"
+   },
+   {
+    "date": "2026-11-07",
+    "author": "Terrance H TwoOh Black",
+    "reply": false,
+    "issue": true,
+    "text": "I only received 9 of my 18-piece set. This is unacceptable! I’ve already sent the email and have not heard anything back.",
+    "id": "Comment-48394748"
+   },
+   {
+    "date": "2026-11-06",
+    "author": "Tyler Sledge",
+    "reply": false,
+    "issue": true,
+    "text": "I know the misen store isn’t doing it but do you think the red and black lids will ever be available without the bodies? I’d really prefer those colors but have all the containers I need.",
+    "id": "Comment-48385432"
+   },
+   {
+    "date": "2026-11-06",
+    "author": "Tyler Sledge",
+    "reply": true,
+    "issue": true,
+    "text": "No way!!!! Yes!!!! That’s awesome, thank you. Apologies if you’ve said that before and I missed it. These containers are so great and those colors will make them even better! Thank you so much for your response and this project.",
+    "id": "Comment-48385949"
+   },
+   {
+    "date": "2026-11-05",
+    "author": "Justine Lee",
+    "reply": false,
+    "issue": true,
+    "text": "Just received my set and I can already tell I'm going to love them and will want to order more. Cleared out my cabinet and the 18 piece Misen set only took up 1/4 the cabinet space that was previously occupied by the 1/3 that number of different shaped pyrexes and lids!",
+    "id": "Comment-48380368"
+   },
+   {
+    "date": "2026-10-31",
+    "author": "J Jhnston",
+    "reply": false,
+    "issue": true,
+    "text": "Received mine! USA west coast. Great quality. Love the Blue color lids. Packaged well. A little heavier than expected but very solidly made. Looking forward to using these! Don't forget to release the vent before trying to seal the lids on! You can hear the swish sound to know it's closed well. Then push vent closed.",
+    "id": "Comment-48350748"
+   },
+   {
+    "date": "2026-10-31",
+    "author": "Rachel Hinkley",
+    "reply": false,
+    "issue": true,
+    "text": "Hi! I just received my order in the mail today. So excited to use them! I know you’re selling the containers with red and black lids now online but is there any way to purchase just the lids? I have enough containers but now that i know the lids could be matched to people in my household it would be so helpful to buy some of the different colors.",
+    "id": "Comment-48349363"
+   },
+   {
+    "date": "2026-10-27",
+    "author": "Lynn Burgess",
+    "reply": false,
+    "issue": true,
+    "text": "Received my 18 piece set today and unboxed everything. It took a bit of effort to separate the pans because of the packaging but not too difficult. Everything looks good. I really like the design of the lids. Just pull up the stopper and push down the lid to form a good seal and push down the stopper. No fuss with trying to get the lip of the lid around the edge of the pan. These are going to be nice. 932 degrees in the oven! I wouldn’t trust my oven over 500.",
+    "id": "Comment-48317179"
+   },
+   {
+    "date": "2026-10-23",
+    "author": "Tom Byrnes",
+    "reply": false,
+    "issue": true,
+    "text": "I received my order a few days ago and they have been great so far. Still running them through their paces but so far they have exceeded my expectations. I love how tight the containers seal and the measuring lines on the inside are a nice touch. I wish there was an XL size! I already got rid of my old plastic storage containers and appreciate the extra space in my cabinets.",
+    "id": "Comment-48297666"
+   },
+   {
+    "date": "2026-10-27",
+    "author": "Laura Zembiec Baker",
+    "reply": true,
+    "issue": true,
+    "text": "Yes! I was just thinking an XL size would be great. I’m thinking shallow but wider/longer. Like a lasagna pan. Not that I make lasagna- but like that. So happy with the quality of these. My daughter went to the post office for me and when she came in she commented about how heavy the package was- 3 of each sizes.",
+    "id": "Comment-48320786"
+   },
+   {
+    "date": "2026-10-22",
+    "author": "Jennifer D",
+    "reply": false,
+    "issue": true,
+    "text": "I received mine and so far they’re great. A bit heavier than I expected, but they work very well and I’ve been able to replace a full shelf of storage containers with a half shelf of these. My only disappointment is that they’re now offering three different color lids.",
+    "id": "Comment-48293549"
+   },
+   {
+    "date": "2026-10-23",
+    "author": "Dylan",
+    "reply": true,
+    "issue": true,
+    "text": "Agreed on the disappointment with the new colors. They haven't even finished shipping yet and they've introduced those. I would have gladly waited additional time and filled out another survey to switch to black.",
+    "id": "Comment-48294575"
+   },
+   {
+    "date": "2026-09-28",
+    "author": "peter cunningham",
+    "reply": false,
+    "issue": true,
+    "text": "Why haven't I received my product? I don't have a new color and the product is listed for sale on the website? I should have mine by now.",
+    "id": "Comment-48131019"
+   },
+   {
+    "date": "2026-09-16",
+    "author": "patrick@patrickwalden.com",
+    "reply": true,
+    "issue": true,
+    "text": "I added an 18-piece set to my cart on the Misen website, used the 15% off code and it's $10 cheaper on your site before tax compared to my kickstarter price (I did early bird and then updated to 18-piece set before the campaign on kickstarter was over). After tax, it's virtually the same price (just a few $ difference). So, I am with Victoria. Why didn't early backers get an actual discount, as promised?",
+    "id": "Comment-48061846"
+   },
+   {
+    "date": "2026-08-29",
+    "author": "Jenny Xia",
+    "reply": false,
+    "issue": true,
+    "text": "Do we get to choose a new lid color for our order?",
+    "id": "Comment-47948130"
+   },
+   {
+    "date": "2026-08-28",
+    "author": "David Quigley",
+    "reply": false,
+    "issue": true,
+    "text": "Can you let me know the dimensions and weight of the \"First 3 Days ONLY - 18-Piece Mixed Set\"",
+    "id": "Comment-47946740"
+   },
+   {
+    "date": "2026-08-28",
+    "author": "Brendan Falkowski",
+    "reply": false,
+    "issue": true,
+    "text": "Exploring NEW lid colors...",
+    "id": "Comment-47941306"
+   },
+   {
+    "date": "2026-08-11",
+    "author": "Natalia",
+    "reply": false,
+    "issue": true,
+    "text": "I can't find the actual dimensions of the containers anywhere?",
+    "id": "Comment-47839616"
+   },
+   {
+    "date": "2026-08-10",
+    "author": "Sarah young",
+    "reply": false,
+    "issue": true,
+    "text": "I ordered 5 18 piece sets in 2 separate orders. (one with 2 and one with 3 sets). But my tripple set had a shipping charge of 63 or more but as I read the faq I see that 3 sets of 18 should cost 21 +15 + 15 or something like $51. might I get a refund for the overage? and the double set could be included to bundle all 5 sets if that is possible. Please let me know. The other set was ordered by Francis Savage",
+    "id": "Comment-47833122"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "David White",
+    "reply": false,
+    "issue": true,
+    "text": "Guys I love your products, and to be clear I just completed my survey as i'm keen to get my 18 piece set as I know they will be amazing. But similar to the other comments, being in Australia, the shipping costs more than the entire 18 piece set + the tax and duties charge (which I'm not sure if these require those to be paid), this results in each item costing almost $20 AUD. I backed your pans previously and it didnt cost anywhere near this much, so this is honestly rather dissapoitning and I really hope for any future campaigns you could take this into consideration and work towards having these costs to customers (particularly in Australia) reduced. Otherwise I really can't justify backing future products",
+    "id": "Comment-47780830"
+   },
+   {
+    "date": "2026-07-24",
+    "author": "Brendan Kennedy",
+    "reply": false,
+    "issue": true,
+    "text": "Please also consider expanding this container system to deli container like sizes. (8,16,32 oz) I used these all the time and I cannot find any in a better material that isn’t plastic. I think these could be a perfect addition to this product line up",
+    "id": "Comment-47740547"
+   },
+   {
+    "date": "2026-07-24",
+    "author": "Gaurav",
+    "reply": false,
+    "issue": true,
+    "text": "Please consider offering replacement standalone bottoms and lids in the future. It's so frustrating not to be able to buy replacements if something breaks and being forced to buy both together.",
+    "id": "Comment-47739437"
+   },
+   {
+    "date": "2026-07-14",
+    "author": "Audrey",
+    "reply": false,
+    "issue": true,
+    "text": "Please make a different color lid. Something more universal to everyone’s kitchen weather that’s modern, basic or high end. Brown, black or grey. I also didn’t see anything regarding spill proof….",
+    "id": "Comment-47674211"
+   },
+   {
+    "date": "2026-07-06",
+    "author": "Michael H.",
+    "reply": false,
+    "issue": true,
+    "text": "Now! If we could just get these to replace plastic deli containers for prep……🤯",
+    "id": "Comment-47628299"
+   },
+   {
+    "date": "2026-07-02",
+    "author": "Randy Biem",
+    "reply": false,
+    "issue": true,
+    "text": "Are there any plans for stretch goals, Like maybe different color lids?",
+    "id": "Comment-47609485"
+   },
+   {
+    "date": "2026-07-05",
+    "author": "John",
+    "reply": true,
+    "issue": true,
+    "text": "I would love color choices. Especially with the massive success of the campaign.",
+    "id": "Comment-47625226"
+   },
+   {
+    "date": "2026-07-01",
+    "author": "Russell Glover",
+    "reply": false,
+    "issue": true,
+    "text": "Okay. This project looks like a great solution. I have one issue though. Small containers. And I mean small ones. Your small is probably the biggest I need. But when I have a couple of onions to store, or an opened pepper pack, with a couple that need keeping for a few days. Please consider an XS size. Maybe 4x3x2 inches. Yes, this would mean another lid size and a size that’s not as stackable as the rest of the family, but small volume foods need somewhere to live each week, your current Small size is overkill.",
+    "id": "Comment-47604275"
+   },
+   {
+    "date": "2026-06-28",
+    "author": "TheGecoNextDoor",
+    "reply": false,
+    "issue": true,
+    "text": "I need this in deli container and ‘sixth-pan’ form factor.",
+    "id": "Comment-47584031"
+   },
+   {
+    "date": "2026-06-25",
+    "author": "JB",
+    "reply": false,
+    "issue": true,
+    "text": "And by the way, for 2 x the First 3 Days ONLY - 18-Piece Mixed Set, I have to agree with other backers here who stated that the shipping charges ($42-$44!) are ridiculously high! I hope these charges get readjusted to something more realistic.",
+    "id": "Comment-47569494"
+   },
+   {
+    "date": "2026-06-24",
+    "author": "Ryan Musser",
+    "reply": false,
+    "issue": true,
+    "text": "I can't wait to get these and perfect timing as I have been looking for replacement food storage and have been slowly converting to glass but hate how heavy some of the glass options are! Any chances these might also come in divider options for meal prepping? (Apologies if this has been asked already....have not had a chance to read through all the comments but can see a lot of folks are just as excited about this project!).",
+    "id": "Comment-47564850"
+   },
+   {
+    "date": "2026-06-24",
+    "author": "Jacob Davis",
+    "reply": true,
+    "issue": true,
+    "text": "Did you consider 400 series stainless for induction compatibility? There is no induction compatible stainless food storage product on the market so it would be a unique offering. Yes it's niche, but, for example we got rid of our microwave after getting an Impulse Labs induction cooktop (it become mostly superfluous) and the only thing I really want is food storage that can be heated directly :)",
+    "id": "Comment-47565828"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Ryan White",
+    "reply": false,
+    "issue": true,
+    "text": "Backed for the whole set! Been a huge Misen fan for a while now. One question, the only thing I assume that might wear out on these is the flanges on the lid. Will you offer replacement lids later on down the road? Thanks in advance.",
+    "id": "Comment-47556118"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Harry",
+    "reply": false,
+    "issue": true,
+    "text": "Why is the shipping so expensive to Australia? It's over half the cost of the 16-piece set.",
+    "id": "Comment-47555410"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Matt B",
+    "reply": false,
+    "issue": true,
+    "text": "Well done on this one. You guys continue to make some of the most practical and innovative products in the home kitchen space. Will you all have the option to purchase replacement lids at some point? With these being glass inserts (and two toddler boys at home), I think I might eventually need to order replacement or backup lids.",
+    "id": "Comment-47552633"
+   },
+   {
+    "date": "2026-06-22",
+    "author": "Benjamin Schwartz",
+    "reply": false,
+    "issue": true,
+    "text": "Could you offer the covers in different colors? Personally, I’d love to see red and green in addition to blue.",
+    "id": "Comment-47551812"
+   }
+  ]
+ },
+ "A_嵌套卡死与难分离": {
+  "hit": 11,
+  "issue": 10,
+  "examples": [
+   {
+    "date": "2026-11-04",
+    "author": "Carol Lee",
+    "reply": false,
+    "issue": true,
+    "text": "I was able to separate the large containers by just tugging on each corner in a round a few times. The lids are so cool, it was so satisfying hearing that hiss of air when it seals. Kept some cookies fresh in a large container. Went to use a 2nd one for leftovers...and then noticed the vent hole in the glass was chipped/scratched. Proceeded to check the lids in the other sets (got all 3 sizes) and they had damaged lids too, with one there was a chip/shard sticking out a little bit and actually cut into the silicone stopper. Ultimately I decided to process as a return since there is no option to just replace some lids, and also just worried that the same thing is going to happen again in a replacement set. Hopefully the kinks get worked out in the future with QC, though not sure I'll be able to bring myself to get them at retail down the line. Return process was easy though, so top notch CS as usual. It really is a neat product though otherwise.",
+    "id": "Comment-48373499"
+   },
+   {
+    "date": "2026-11-03",
+    "author": "Brittany Hill",
+    "reply": false,
+    "issue": true,
+    "text": "Got mine today. The medium containers are stuck together and we can’t pull them apart. Large and small sets were able to be separated easily",
+    "id": "Comment-48364567"
+   },
+   {
+    "date": "2026-10-27",
+    "author": "Lynn Burgess",
+    "reply": false,
+    "issue": true,
+    "text": "Received my 18 piece set today and unboxed everything. It took a bit of effort to separate the pans because of the packaging but not too difficult. Everything looks good. I really like the design of the lids. Just pull up the stopper and push down the lid to form a good seal and push down the stopper. No fuss with trying to get the lip of the lid around the edge of the pan. These are going to be nice. 932 degrees in the oven! I wouldn’t trust my oven over 500.",
+    "id": "Comment-48317179"
+   },
+   {
+    "date": "2026-10-21",
+    "author": "Wes Raffel",
+    "reply": false,
+    "issue": true,
+    "text": "Hi. Just received the containers and for the life of me, I can’t separate them. Any advice on how to do so? Not impressed with the packaging as such. Thanks.",
+    "id": "Comment-48281074"
+   },
+   {
+    "date": "2026-10-20",
+    "author": "Jarret",
+    "reply": false,
+    "issue": true,
+    "text": "How can I get a refund? I bought 3 containers and 3 lids in each siz, but can only get 2 of them to pull apart. Tried the freezer method, but it didn't work.",
+    "id": "Comment-48272785"
+   },
+   {
+    "date": "2026-10-20",
+    "author": "karen clark",
+    "reply": false,
+    "issue": true,
+    "text": "Just got mine in! In process of unpacking and glad for the freezer tip. Will check for dents in case it happened (outer box looked dented/squished a wee bit). So far they look amazing and well built!",
+    "id": "Comment-48269943"
+   },
+   {
+    "date": "2026-10-15",
+    "author": "Tim Chen",
+    "reply": false,
+    "issue": true,
+    "text": "Well this is extremely disappointing. Two of my containers are completely stuck together and Misen will not replace them. I've followed all their directions on how to separate them, breaking two wooden spoons and slicing my finger in the process. The best they can do is tell me that this doesn't count as a product defect and to stick it in the freezer even longer than I have already 🙄.",
+    "id": "Comment-48241841"
+   },
+   {
+    "date": "2026-10-13",
+    "author": "Tamara",
+    "reply": false,
+    "issue": true,
+    "text": "My order arrived yesterday, and I'm so thrilled with them! I was glad to have read here earlier that the packing paper makes the containers really wedge together, so I didn't freak out when I ran into that issue! Now that they are unpacked, washed, and dried, they come apart with no problem.",
+    "id": "Comment-48223887"
+   },
+   {
+    "date": "2026-10-13",
+    "author": "Tim Chen",
+    "reply": true,
+    "issue": true,
+    "text": "mine are super stuck together also. i can't even tap them apart with a rubber mallet.",
+    "id": "Comment-48221864"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Adam M",
+    "reply": true,
+    "issue": true,
+    "text": "There's one really tricky mandatory open-text question (shape of future boxes) that's wedged in between a bunch of optional text boxes. Check to make sure you got that one. Shame on Misen for not testing the pledge manager with incomplete submissions. If they did, they might realize that it didn't post helpful error messages or jump to unfilled fields... probably because it was made for quick shipping info, not 22 question product marketing questionnaires.",
+    "id": "Comment-47783173"
+   }
+  ]
+ },
+ "F_强制问卷与AI客服": {
+  "hit": 56,
+  "issue": 56,
+  "examples": [
+   {
+    "date": "2026-11-03",
+    "author": "Preston Bolton",
+    "reply": false,
+    "issue": true,
+    "text": "Please check if you received my survey. I haven’t received my pledges.",
+    "id": "Comment-48369113"
+   },
+   {
+    "date": "2026-10-23",
+    "author": "Dylan",
+    "reply": true,
+    "issue": true,
+    "text": "Agreed on the disappointment with the new colors. They haven't even finished shipping yet and they've introduced those. I would have gladly waited additional time and filled out another survey to switch to black.",
+    "id": "Comment-48294575"
+   },
+   {
+    "date": "2026-10-21",
+    "author": "Noah Lesgold",
+    "reply": true,
+    "issue": true,
+    "text": "You know, auto replying to comments with GenAI nonsense doesn’t make me feel better about my purchase, or more seen/appreciated. You have good products; you don’t need this crap.",
+    "id": "Comment-48279007"
+   },
+   {
+    "date": "2026-09-05",
+    "author": "A Kall",
+    "reply": false,
+    "issue": true,
+    "text": "Can you confirm I will be receiving my order? I had trouble with the survey being completed by Aug 31",
+    "id": "Comment-47992727"
+   },
+   {
+    "date": "2026-09-02",
+    "author": "Linda",
+    "reply": false,
+    "issue": true,
+    "text": "I'm confused. I got a confirmation from the pledge manager but I'm not sure if this was the fulfillment survey. Usually fulfillment survey response emails start with \"survey confirmation.\" I am order #2440948",
+    "id": "Comment-47969854"
+   },
+   {
+    "date": "2026-08-28",
+    "author": "Matt Nguyen",
+    "reply": false,
+    "issue": true,
+    "text": "I have a few pledges going. Can you please check if I filled out the survey yet? Thank you",
+    "id": "Comment-47943401"
+   },
+   {
+    "date": "2026-08-21",
+    "author": "Howie",
+    "reply": false,
+    "issue": true,
+    "text": "What I put in the survey:",
+    "id": "Comment-47900717"
+   },
+   {
+    "date": "2026-08-16",
+    "author": "PhantomMoon",
+    "reply": false,
+    "issue": true,
+    "text": "The shipping cost sucks (Idid pay though) but that survey sucks even more.",
+    "id": "Comment-47871609"
+   },
+   {
+    "date": "2026-08-14",
+    "author": "Buddy Clemmer",
+    "reply": false,
+    "issue": true,
+    "text": "Wow. That survey was horrible. Please put survey requirements in the campaign description for future kickstarters so I can avoid those",
+    "id": "Comment-47859271"
+   },
+   {
+    "date": "2026-08-09",
+    "author": "Tim Thomas",
+    "reply": false,
+    "issue": true,
+    "text": "Was the survey long and obnoxious? Yes.",
+    "id": "Comment-47831953"
+   },
+   {
+    "date": "2026-08-14",
+    "author": "Jason Dunn",
+    "reply": true,
+    "issue": true,
+    "text": "Yeah, I have to agree on the survey. Whoever thought this was a good idea was simply wrong.",
+    "id": "Comment-47863102"
+   },
+   {
+    "date": "2026-08-07",
+    "author": "Taylor",
+    "reply": false,
+    "issue": true,
+    "text": "I'm really excited to receive my order! Was the survey long ... yeah. But nothing to complain about. Thank you Misen for your continued communication! Yay :)",
+    "id": "Comment-47821279"
+   },
+   {
+    "date": "2026-08-07",
+    "author": "Elias",
+    "reply": false,
+    "issue": true,
+    "text": "Making a *22 question* (wow!) product survey mandatory to fill out to get the product was obnoxious, and I was then rewarded by having to pay way more than I anticipated for shipping. I started out in good faith for the first few questions, thinking they may be fast and easy checkbox questions, but after question 10 I got fatigued and really annoyed. Those questions were not easy to answer— asking me what my THIRD most used usecase is for a product a don’t own yet??? Really?? How am I supposed to know? 22 questions is insane. Make it optional or a marketing email, but don’t put require it to be filled out to get the product… that’s just infuriating. I was on my lunch break and just wanted to wrap up my order and ended up spending way more brain power than I wanted to and just ended my second (and maybe last tbh) Misen kickstarter experience all pissed off and annoyed. Left a really bad taste in my mouth as this was my last interaction with the purchasing experience.",
+    "id": "Comment-47819645"
+   },
+   {
+    "date": "2026-08-07",
+    "author": "David E.",
+    "reply": false,
+    "issue": true,
+    "text": "Screw you and your forced survey! As you can see by my history, I've backed pretty much everything you've put out. Never again!",
+    "id": "Comment-47818042"
+   },
+   {
+    "date": "2026-08-04",
+    "author": "Rick",
+    "reply": false,
+    "issue": true,
+    "text": "Surveys like this should be optional, both to respect the time of the backers and to give actual good data for your market research.",
+    "id": "Comment-47799746"
+   },
+   {
+    "date": "2026-08-03",
+    "author": "Mark",
+    "reply": false,
+    "issue": true,
+    "text": "“ This survey contains 22 questions, which need to be answered before you can complete your pledge”",
+    "id": "Comment-47795373"
+   },
+   {
+    "date": "2026-08-03",
+    "author": "Russell Glover",
+    "reply": false,
+    "issue": true,
+    "text": "Yeah, I lied and contradicted so the way through that survey. Hope others have done the same too ruin your market research. Utterly disgusting behaviour. Never backing you again. Especially with the shipping cost doubling my spend. Backed a very small number out units, they better weigh a tonne with what you’re charging.",
+    "id": "Comment-47792604"
+   },
+   {
+    "date": "2026-08-02",
+    "author": "Iris",
+    "reply": false,
+    "issue": true,
+    "text": "Utterly annoying survey that presents an apparently active continue button but is nagging about fields for container types I never indicated I used. And if you're going to make a field required, there'd better be an N/A option.",
+    "id": "Comment-47791989"
+   },
+   {
+    "date": "2026-08-02",
+    "author": "Barry Johnson",
+    "reply": false,
+    "issue": true,
+    "text": "Absolutely obnoxious survey. If you want to do an independent marketing survey, fine, blast it out. The fact that I needed to deal with all of it just to provide shipping information for a product for which I have already paid is absurd. Hopefully will remember this in the future before I click \"Back now\" on another one of your campaigns.",
+    "id": "Comment-47791767"
+   },
+   {
+    "date": "2026-08-02",
+    "author": "Michael Ivanitsky",
+    "reply": false,
+    "issue": true,
+    "text": "It will not allow me to submit the completed survey.",
+    "id": "Comment-47791679"
+   },
+   {
+    "date": "2026-08-03",
+    "author": "Russell Glover",
+    "reply": true,
+    "issue": true,
+    "text": "I don’t want to participate in your survey. Honestly, what was your thought process here? Hope would you feel buying something then receiving that monstrosity?",
+    "id": "Comment-47792553"
+   },
+   {
+    "date": "2026-08-02",
+    "author": "Dan H.",
+    "reply": false,
+    "issue": true,
+    "text": "Survey feedback:",
+    "id": "Comment-47788621"
+   },
+   {
+    "date": "2026-08-01",
+    "author": "Heather Hildreth",
+    "reply": false,
+    "issue": true,
+    "text": "I don’t get all the comments whining about the survey. I’m backing essentially a prototype product, and if I like it, I’ll buy more when it’s available on the Misen website. I’d love to have varieties and options that better suit my needs, and I’m happy to spend just a few short minutes answering questions that will help narrow down the direction these storage containers go in the future.",
+    "id": "Comment-47786279"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "reddin",
+    "reply": false,
+    "issue": true,
+    "text": "This forced product survey is awful",
+    "id": "Comment-47783646"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Jerseydevil",
+    "reply": false,
+    "issue": true,
+    "text": "A 22-question survey with mandatory answers is inconsiderate and disrespectful of my time. I suspect this is the last time a I will back one of your Kickstarter projects because of such nonsense.",
+    "id": "Comment-47783239"
+   },
+   {
+    "date": "2026-08-02",
+    "author": "Dan H.",
+    "reply": true,
+    "issue": true,
+    "text": "I shared the same feedback and got roughly the same response from Misen. The survey may not be useful to them because I suspect there were many people who did as I did and simply clicked boxes to get through it. An optional survey is reasonable, or provide some incentive to complete such an extensive market research survey.",
+    "id": "Comment-47788584"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "David White",
+    "reply": false,
+    "issue": true,
+    "text": "Guys I love your products, and to be clear I just completed my survey as i'm keen to get my 18 piece set as I know they will be amazing. But similar to the other comments, being in Australia, the shipping costs more than the entire 18 piece set + the tax and duties charge (which I'm not sure if these require those to be paid), this results in each item costing almost $20 AUD. I backed your pans previously and it didnt cost anywhere near this much, so this is honestly rather dissapoitning and I really hope for any future campaigns you could take this into consideration and work towards having these costs to customers (particularly in Australia) reduced. Otherwise I really can't justify backing future products",
+    "id": "Comment-47780830"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Susan Hunt Yule",
+    "reply": false,
+    "issue": true,
+    "text": "I also couldn't get the continue button to work after filling out the survey. I hope this is just because it's not live until tomorrow.",
+    "id": "Comment-47780385"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Adam M",
+    "reply": true,
+    "issue": true,
+    "text": "There's one really tricky mandatory open-text question (shape of future boxes) that's wedged in between a bunch of optional text boxes. Check to make sure you got that one. Shame on Misen for not testing the pledge manager with incomplete submissions. If they did, they might realize that it didn't post helpful error messages or jump to unfilled fields... probably because it was made for quick shipping info, not 22 question product marketing questionnaires.",
+    "id": "Comment-47783173"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "PAUL STRATTON",
+    "reply": false,
+    "issue": true,
+    "text": "I signed up for a product. I was not aware that I would be forced to do a Marketing Campaign for you. I should be compensated for do your Research for your future products.",
+    "id": "Comment-47780255"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Shaun Skelton",
+    "reply": true,
+    "issue": true,
+    "text": "Paul is correct. I do not care that you value my feedback. The support I agreed to give you was the funding for this project. Forcing us to complete a long survey is very inappropriate.",
+    "id": "Comment-47783212"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Paul Kim",
+    "reply": false,
+    "issue": true,
+    "text": "This survey crap is complete BS i just tried to fill this out - asked kick starter support and they say \"don't worry, they don't charge you\" and now i have an stuck charge. This process is complete waste of time. Just send me a bloody survey based on my original order - WTF. Fix this.",
+    "id": "Comment-47780169"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "blyth",
+    "reply": false,
+    "issue": true,
+    "text": "I am extremely annoyed that the survey is not optional. Tried twice to fill it out, keep getting errors, but no clue why. So now I’m stuck unable to finalize for items I’ve already paid for! Make it optional please!",
+    "id": "Comment-47780155"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Jason",
+    "reply": true,
+    "issue": true,
+    "text": "They're basically telling you to do more work in order to receive the items you've backed and already paid for. More work on top than that ridiculous mandatory survey. Work on top of work.",
+    "id": "Comment-47783808"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Mark Schaffner",
+    "reply": false,
+    "issue": true,
+    "text": "I just want to say, that survey should have been optional. You will get bad data from that survey because you're forcing people to fill it in to receive the rewards they've paid for. Some people will absolutely just mark whatever on it to make it go away. That was extremely long and extremely annoying to have to fill out to finalize my pledge.",
+    "id": "Comment-47780102"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "dune",
+    "reply": false,
+    "issue": true,
+    "text": "WTH is going on with the survey we have to fill price is about 100e vat should be then about 20 not 30 euros ... what is duties ? as VAT is all i should have to pay when buying stuff in europe price is price + 20% logic and 62 dollar for shipping 18 pieces doesnt make sense ... such a mess to pay about same price as \"device\" for shipping VAT annd stuff",
+    "id": "Comment-47780068"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Joshua Meyer",
+    "reply": false,
+    "issue": true,
+    "text": "What’s with this giant survey that I can’t skip. This is ridiculous",
+    "id": "Comment-47779492"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Floyd",
+    "reply": false,
+    "issue": true,
+    "text": "This will be my last Misen backed project. The requirement of the survey was absurd and not something I agreed to when I pledged. Furthermore, this is the only project I have had to make a second payment for shipping and tax. All other project had this incorporated into my pledge. This was misleading on the final price.",
+    "id": "Comment-47778863"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Raphael Ulysses",
+    "reply": false,
+    "issue": true,
+    "text": "Since you only seem to be putting up AI responses to the new comments and not old nested comments. Requiring this survey is against kickstarters privacy policy, you are only allowed to ask backers for information that is necessary for the fulfillment of the pledge, everything else on your survey is considered personal data. Kickstarter article: 115005135974-What-information-can-I-see-about-my-backers",
+    "id": "Comment-47778813"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Jason",
+    "reply": false,
+    "issue": true,
+    "text": "22 survey questions that must be answered before the pledge can be completed is really annoying. I bet many people would be happy to donate their time to help the company, but, for me, goodwill has been lost by holding the pledge hostage and forcing me to complete market research in order to get the products.",
+    "id": "Comment-47778687"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Jason",
+    "reply": true,
+    "issue": true,
+    "text": "Two options: a survey or a refund - you're just making it worse. This was a dumb idea to begin with, and when many people point it out, your solution is another dumb idea.",
+    "id": "Comment-47778732"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Michael Morfeld",
+    "reply": true,
+    "issue": true,
+    "text": "Yeah wow. I was not happy about the forced survey... but coming on here to see \"oh you don't like it? well fuck right off then!\" from Misen is a real eye opener for how they really view their customers.",
+    "id": "Comment-47778881"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Adam M",
+    "reply": true,
+    "issue": true,
+    "text": "@Misen so it's a human copy-pasting the same 3-4 responses to customers who have complained about shipping and the survey? You're missing many of the nuances in the comments. For example, I explicitly said I finished out the survey and you still gave me the same boilerplate about \"if you'd honestly rather skip it...\"",
+    "id": "Comment-47783156"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Adam M",
+    "reply": false,
+    "issue": true,
+    "text": "Genuinely excited about this product, but 22 questions of market research is outrageous. I get that some of this is to inform roadmap, but you’re asking us for feedback before we’ve even gotten to use the product.",
+    "id": "Comment-47778557"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Adam M",
+    "reply": true,
+    "issue": true,
+    "text": "@Misen -- these didn't \"feel\" mandatory; they WERE mandatory. That's the problem. As I said if you'd bothered to read my comment instead of pasting the same boilerplate response, I filled out the questions already and would have filled them out even if they were optional. But as is, you're going to have some people clicking on random options just to get through the survey. You're burning customer goodwill and diluting your data quality, and then cutting off your nose to spite your face by doubling down and offering refunds if people don't want to do the survey.",
+    "id": "Comment-47778661"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Jason",
+    "reply": true,
+    "issue": true,
+    "text": "I completely agree. They were mandatory, and I actually used the word \"goodwill\" in my comment too. Refunds for those that choose not to do the survey is ridiculous and a waste of everyone's time.",
+    "id": "Comment-47778715"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Raphael Ulysses",
+    "reply": true,
+    "issue": true,
+    "text": "@Adam its not even wortg commenting here, it's clearly an AI bot. You can see several lengthy responses all happening in the same minute. Right now I count probably lengthy comments with a \"5 minutes ago\" time stamp, all with clearly AI writing, It doesn't seem like it can do anything but cancel or issue refunds",
+    "id": "Comment-47778869"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Jennifer D",
+    "reply": false,
+    "issue": true,
+    "text": "I've tried several times to submit the pledge manager form on both laptop and iPhone and after I complete the survey and click submit, nothing happens.",
+    "id": "Comment-47778552"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "B. McG",
+    "reply": false,
+    "issue": true,
+    "text": "I don't love the \"if you don't fill out our survey your pledge may be considered bonus funding\" approach... also, the shipping plus tax puts my total at almost $200, which equates to nearly $22 for each of the containers..... I definitely would not have done this had I known that crazy price. Pretty disappointing.",
+    "id": "Comment-47778538"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Dennis H",
+    "reply": false,
+    "issue": true,
+    "text": "WTF holding our cookware hostage unless we fill out your 22 question marketing survey is BS. Pay for your own research; don't force us to spend time doing it.",
+    "id": "Comment-47778303"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Adam M",
+    "reply": true,
+    "issue": true,
+    "text": "The funny not funny part about this is they’ll also get really crummy data because most people will click whatever just to get the survey over with.",
+    "id": "Comment-47778591"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Raphael Ulysses",
+    "reply": false,
+    "issue": true,
+    "text": "I refuse to do a 22 question survey. Not interested in working for a product I thought I was purchasing/backing. What are next options?",
+    "id": "Comment-47777961"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Adam M",
+    "reply": true,
+    "issue": true,
+    "text": "Genuinely excited about this product, but 22 questions of market research is outrageous. I get that some of this is to inform roadmap, but you’re asking us for feedback before we’ve even gotten to use the product.",
+    "id": "Comment-47778556"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Raphael Ulysses",
+    "reply": true,
+    "issue": true,
+    "text": "@Misen this is actually against Kickstarters privacy policy, you are only allowed to request information required for fulfilling the project, asking superfluous market research details is not required and against kickstarter policy. Quote from kickstarter",
+    "id": "Comment-47778652"
+   },
+   {
+    "date": "2026-07-05",
+    "author": "Liam Vingoe",
+    "reply": false,
+    "issue": true,
+    "text": "Yes please do different coloured lids, do a survey to ask what colours people would like most, so you can get the top 5-6 or something, I personally would love a pastel yellow",
+    "id": "Comment-47625784"
+   },
+   {
+    "date": "2026-06-24",
+    "author": "Robert Newman",
+    "reply": false,
+    "issue": true,
+    "text": "I backed the full set, but did not add extras. I don't see that I can add them now, manage doesn't bring up add-ons. Is there a way to do that? I'd prefer the earlybird price and I assume that price won't be available through the survey.",
+    "id": "Comment-47562815"
+   }
+  ]
+ },
+ "D_运费税费与早鸟价争议": {
+  "hit": 75,
+  "issue": 64,
+  "examples": [
+   {
+    "date": "2026-10-26",
+    "author": "Leon Real",
+    "reply": false,
+    "issue": true,
+    "text": "Still nothing. Even after paying your exorbitant shipping fee. I'm due away on 25th November until next year. I need these before I leave as I won't have anyone to accept delivery.",
+    "id": "Comment-48313890"
+   },
+   {
+    "date": "2026-10-17",
+    "author": "A",
+    "reply": false,
+    "issue": true,
+    "text": "It's a shame that the cost comes out to be the same as ordering on the website and not having to wait a long time for delivery. Early bird deal was kind of false premise when you include cost of shipping. 20 dollars btw. At a discount on their site you'd get at the same price in total",
+    "id": "Comment-48254774"
+   },
+   {
+    "date": "2026-10-08",
+    "author": "John Russ",
+    "reply": false,
+    "issue": true,
+    "text": "Have you considered including an insert tray to elevate stored items? This would be really useful for dry brining or keeping fruit off the bottom.",
+    "id": "Comment-48196071"
+   },
+   {
+    "date": "2026-09-23",
+    "author": "Adit Shah",
+    "reply": false,
+    "issue": true,
+    "text": "I have just read some of the other comments and it seems, thankfully, I am not the only one who through the discrepancy in shipping costs were quite a surprise and to a large extent unfair for backing the project early.",
+    "id": "Comment-48100415"
+   },
+   {
+    "date": "2026-09-16",
+    "author": "patrick@patrickwalden.com",
+    "reply": true,
+    "issue": true,
+    "text": "I added an 18-piece set to my cart on the Misen website, used the 15% off code and it's $10 cheaper on your site before tax compared to my kickstarter price (I did early bird and then updated to 18-piece set before the campaign on kickstarter was over). After tax, it's virtually the same price (just a few $ difference). So, I am with Victoria. Why didn't early backers get an actual discount, as promised?",
+    "id": "Comment-48061846"
+   },
+   {
+    "date": "2026-09-01",
+    "author": "Robin Bennett",
+    "reply": true,
+    "issue": true,
+    "text": "Yes. 104 usd for a set, 105$ (shipping, duty & taxes). (I also bought an additional 6 piece set but still…) I agree that someone, somewhere is making a bundle on shipping fees vs product profits.",
+    "id": "Comment-47967368"
+   },
+   {
+    "date": "2026-08-29",
+    "author": "Alex",
+    "reply": false,
+    "issue": true,
+    "text": "Why is it that if I go to misem.com and try ordering the same items I got here, the shipping is £14.71 (~$20) but on pledge manager, it is $98. I live in the UK.",
+    "id": "Comment-47946902"
+   },
+   {
+    "date": "2026-08-16",
+    "author": "PhantomMoon",
+    "reply": false,
+    "issue": true,
+    "text": "The shipping cost sucks (Idid pay though) but that survey sucks even more.",
+    "id": "Comment-47871609"
+   },
+   {
+    "date": "2026-08-22",
+    "author": "Seth Weissman",
+    "reply": true,
+    "issue": true,
+    "text": "Huh? I got the deluxe package ($114 with early pledge), and my shipping was $22. Where are you, Antarctica? North Korea?",
+    "id": "Comment-47907265"
+   },
+   {
+    "date": "2026-08-28",
+    "author": "Alex",
+    "reply": true,
+    "issue": true,
+    "text": "If I go to misem.com and try ordering the same items I got here, the shipping is ~$20. On pledge manager, it is $98. I live in the UK, so yes, shipping rates is a rip-off. Someone is making a bunch of money on it.",
+    "id": "Comment-47944985"
+   },
+   {
+    "date": "2026-08-12",
+    "author": "Martin Isabelle",
+    "reply": true,
+    "issue": true,
+    "text": "That's it really. Just want to make sure shipping is still planned for October and you are still communicating with us. There are lots of KickStarter projects out there that take the money and run - so appreciate the response.",
+    "id": "Comment-47844396"
+   },
+   {
+    "date": "2026-08-11",
+    "author": "Marc-André Paquin",
+    "reply": false,
+    "issue": true,
+    "text": "I have to admit I'm very frustrated with the shipping costs; they amount is almost the same as the pledge itself. We should have been better informed about such a high shipping cost. if I was known, I wouldn't have participated.",
+    "id": "Comment-47842621"
+   },
+   {
+    "date": "2026-08-15",
+    "author": "Deanne Taenzer",
+    "reply": true,
+    "issue": true,
+    "text": "Jason, not sure if you are in the US or not, but there was an estimated shipping cost which was a lot different than the actual. And that is where this gets tricky. Previous shipments of heavier items were less so it logically made sense to use that as a baseline.",
+    "id": "Comment-47864111"
+   },
+   {
+    "date": "2026-08-15",
+    "author": "Jason Dunn",
+    "reply": true,
+    "issue": true,
+    "text": "I'm Canadian, but I live in the USA, so I did see the very high shipping costs, and I completely understand why people were upset about them. I'm not sure if it's the size or the weight or something with tariffs, but I understand completely why people are shocked about the high costs, it's brutal, but these items are definitely bigger than your average Kickstarter item so that must play a factor...",
+    "id": "Comment-47865773"
+   },
+   {
+    "date": "2026-08-15",
+    "author": "Roshan",
+    "reply": true,
+    "issue": true,
+    "text": "The shipping costs are indeed brutal, but they did communicate them in multiple places. What caught me off guard was the tax (23% VAT here in Europe). I thought that is usually factored into the original pledge price. That is what threw me off (even though I ultimately decided to keep my pledge in place).",
+    "id": "Comment-47867836"
+   },
+   {
+    "date": "2026-08-10",
+    "author": "Sarah young",
+    "reply": false,
+    "issue": true,
+    "text": "I ordered 5 18 piece sets in 2 separate orders. (one with 2 and one with 3 sets). But my tripple set had a shipping charge of 63 or more but as I read the faq I see that 3 sets of 18 should cost 21 +15 + 15 or something like $51. might I get a refund for the overage? and the double set could be included to bundle all 5 sets if that is possible. Please let me know. The other set was ordered by Francis Savage",
+    "id": "Comment-47833122"
+   },
+   {
+    "date": "2026-08-07",
+    "author": "Astrid",
+    "reply": false,
+    "issue": true,
+    "text": "Misen's shipping costs to Australia are incredibly expensive - effectively doubling the price of your products for us, whether backing your crowdfunding events or ordering directly from your website. You really need to find a more affordable way to make your products available in Australia. There are so many of your products that I would love to purchase but just cannot justify the shipping cost.",
+    "id": "Comment-47820993"
+   },
+   {
+    "date": "2026-08-07",
+    "author": "Jacob Wilson Lee",
+    "reply": false,
+    "issue": true,
+    "text": "Hi, thank you for making strides in improving the product and packaging and trying to lower shipping cost.",
+    "id": "Comment-47819918"
+   },
+   {
+    "date": "2026-08-03",
+    "author": "dune",
+    "reply": false,
+    "issue": true,
+    "text": "what is going on with those insane fees a product at 100 wich is pretty small and lightweigt if stacked so use third party shipmment shipping through european warehouse on my side so no vat plus cheap shipping and lets call it as day deal ?",
+    "id": "Comment-47796919"
+   },
+   {
+    "date": "2026-08-03",
+    "author": "dune",
+    "reply": false,
+    "issue": true,
+    "text": "You need to find third party for shipping with warehouse in Europe thanks to that no vat no insane shipping fee for sur a small and lick package ! Sometime I order huge and heavy stuff and price is often less for shipping so just cut the crap it’s easy to say kickstarter is responsible for! You are so you need to take action !!!!",
+    "id": "Comment-47795929"
+   },
+   {
+    "date": "2026-08-03",
+    "author": "Russell Glover",
+    "reply": false,
+    "issue": true,
+    "text": "Yeah, I lied and contradicted so the way through that survey. Hope others have done the same too ruin your market research. Utterly disgusting behaviour. Never backing you again. Especially with the shipping cost doubling my spend. Backed a very small number out units, they better weigh a tonne with what you’re charging.",
+    "id": "Comment-47792604"
+   },
+   {
+    "date": "2026-08-01",
+    "author": "face",
+    "reply": false,
+    "issue": true,
+    "text": "As others have already mentioned the shipping situation on this kickstarter is daylight robbery. I appreciate you need to charge for shipping, and that the World is a volatile place at the moment, but this project has been the least transparent, and easily the most expensive, of any I've backed recently.",
+    "id": "Comment-47787364"
+   },
+   {
+    "date": "2026-08-03",
+    "author": "dune",
+    "reply": true,
+    "issue": true,
+    "text": "Same case doesn’t make sense to pay 100e for vat plus shipping for a 100e product !",
+    "id": "Comment-47795937"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Dominic Bopulas",
+    "reply": false,
+    "issue": true,
+    "text": "Hi. Products look promising but shipping fee costing $62(to Malaysia) on top on duties and tax amounting to $57, that's almost the same price of what I pledged for the product.",
+    "id": "Comment-47781597"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Michael Meyer",
+    "reply": false,
+    "issue": true,
+    "text": "Hi, I really like your pans and thatfor also wanted to give the boxes a Shot. But I didn’t tried my Eyes when I just saw what shipping costs adds to it while you just posted “lower shipping rates”. Honestly 228$ for the 18 peace set but on top of that shipping with ~170$?",
+    "id": "Comment-47781098"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "David White",
+    "reply": false,
+    "issue": true,
+    "text": "Guys I love your products, and to be clear I just completed my survey as i'm keen to get my 18 piece set as I know they will be amazing. But similar to the other comments, being in Australia, the shipping costs more than the entire 18 piece set + the tax and duties charge (which I'm not sure if these require those to be paid), this results in each item costing almost $20 AUD. I backed your pans previously and it didnt cost anywhere near this much, so this is honestly rather dissapoitning and I really hope for any future campaigns you could take this into consideration and work towards having these costs to customers (particularly in Australia) reduced. Otherwise I really can't justify backing future products",
+    "id": "Comment-47780830"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "dune",
+    "reply": false,
+    "issue": true,
+    "text": "WTH is going on with the survey we have to fill price is about 100e vat should be then about 20 not 30 euros ... what is duties ? as VAT is all i should have to pay when buying stuff in europe price is price + 20% logic and 62 dollar for shipping 18 pieces doesnt make sense ... such a mess to pay about same price as \"device\" for shipping VAT annd stuff",
+    "id": "Comment-47780068"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Andreas Mavrantonakis",
+    "reply": false,
+    "issue": true,
+    "text": "Extremely disappointed with the extra shipping charges. After adding shipping costs to Spain, VAT and VAT for shipping, the price went almost double than the original pledge.",
+    "id": "Comment-47779558"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Matt Foster",
+    "reply": false,
+    "issue": true,
+    "text": "You've got to be more upfront about those shipping costs. Real kick getting that extra at the end without any warning it would be coming.",
+    "id": "Comment-47779439"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Pedro Miura",
+    "reply": false,
+    "issue": true,
+    "text": "The price of shipping is unacceptable, it pushed the price of the containers to an unreasonable point.",
+    "id": "Comment-47779212"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Floyd",
+    "reply": false,
+    "issue": true,
+    "text": "This will be my last Misen backed project. The requirement of the survey was absurd and not something I agreed to when I pledged. Furthermore, this is the only project I have had to make a second payment for shipping and tax. All other project had this incorporated into my pledge. This was misleading on the final price.",
+    "id": "Comment-47778863"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Roshan",
+    "reply": false,
+    "issue": true,
+    "text": "(currently weighing my hate of searching for the right size lid for chipped glass containers vs. €150 in shipping and VAT on top of the product cost)",
+    "id": "Comment-47778791"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Ethan Kellogg",
+    "reply": false,
+    "issue": true,
+    "text": "Any way we can tack on existing Misen products without having to pay extra in shipping costs? Would love to get a knife or two, but don't want to have to spend over $100 on the website.",
+    "id": "Comment-47778613"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Blizz Lim",
+    "reply": false,
+    "issue": true,
+    "text": "im gonna be holding out on completing the pledge manager in hopes of the base shipping cost to get lowered for asia. i assume they will be manufactured in china, is there no way to have it shipped directly from the factory to the region to reduce costs? kinda ridiculous to have fees for shipping + taxes to cost almost as much as the product itself. hope for an update on this soon",
+    "id": "Comment-47778579"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "B. McG",
+    "reply": false,
+    "issue": true,
+    "text": "I don't love the \"if you don't fill out our survey your pledge may be considered bonus funding\" approach... also, the shipping plus tax puts my total at almost $200, which equates to nearly $22 for each of the containers..... I definitely would not have done this had I known that crazy price. Pretty disappointing.",
+    "id": "Comment-47778538"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "McWetty",
+    "reply": true,
+    "issue": true,
+    "text": "Also, my taxes were calculated wrong. They were charged at 7% but we're only 6%. Not a big deal, but I think the PM has a bug.",
+    "id": "Comment-47778503"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "McWetty",
+    "reply": true,
+    "issue": true,
+    "text": "I already paid the $21. I am an early bird backer ($114 level) so I figure that savings went to shipping.",
+    "id": "Comment-47778937"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Dustin",
+    "reply": true,
+    "issue": true,
+    "text": "Hi, that isn't what I'm saying. I'll shoot you an email, but the shipping cost for a 6-piece reward + 18 piece add-on is MORE expensive than an 18-reward + 6-piece add-on. Is that something you can fix? Thanks.",
+    "id": "Comment-47778913"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Tom Green",
+    "reply": false,
+    "issue": true,
+    "text": "Shipping costs AND vat... That was a kick in the teeth. This is the last misen campaign I'm backing.",
+    "id": "Comment-47778274"
+   },
+   {
+    "date": "2026-07-31",
+    "author": "Leon Real",
+    "reply": false,
+    "issue": true,
+    "text": "Shipping cost is outrageous. We're not even talking customs fees.",
+    "id": "Comment-47778204"
+   },
+   {
+    "date": "2026-07-20",
+    "author": "Michael E. McKinzy Sr.",
+    "reply": false,
+    "issue": true,
+    "text": "So, I'm an inventor with three United States Patent and Trademark Office (USPTO) issued patents, the last one was issued on April 21, 2026, as eGrant electronically issued patent number: US12,605,703. I wanted to know whether any patents have been issued for this Kickstarter project. Michael Eugene McKinzy, Sr., Inventor and Innovator of EVoteTechnology -07-19-2026",
+    "id": "Comment-47708455"
+   },
+   {
+    "date": "2026-07-16",
+    "author": "Alex",
+    "reply": false,
+    "issue": true,
+    "text": "Can we get a refund/cancel after the campaign closes when we find out the final total with shipping/VAT/import duties or do we have to make this decision in the next couple of days?",
+    "id": "Comment-47693461"
+   },
+   {
+    "date": "2026-07-16",
+    "author": "Sander Lambrechts",
+    "reply": false,
+    "issue": true,
+    "text": "I see rest of the world 62 dollar base shipping, but does that also include EU with all taxes included or do we need to pay all the import taxes afterwards as well if not shipping EU friendly?",
+    "id": "Comment-47689985"
+   },
+   {
+    "date": "2026-07-16",
+    "author": "Light",
+    "reply": false,
+    "issue": true,
+    "text": "Quick question about the shipping rates that were mentioned in the recent update.",
+    "id": "Comment-47689633"
+   },
+   {
+    "date": "2026-07-16",
+    "author": "Pasan Chandraweera",
+    "reply": true,
+    "issue": true,
+    "text": "Yes, I would like to know as well. I'm hoping that the initial pledge will also get that shipping rate discount. Or is it that if I do an add-on, then the next round gets bundled and will get a lower rate?",
+    "id": "Comment-47689808"
+   },
+   {
+    "date": "2026-07-09",
+    "author": "Em K",
+    "reply": true,
+    "issue": true,
+    "text": "+1 wanting a comprehensive shipping fees update",
+    "id": "Comment-47651449"
+   },
+   {
+    "date": "2026-07-01",
+    "author": "Miles",
+    "reply": false,
+    "issue": true,
+    "text": "I ordered 6 of the 12 piece sets. The 18 piece sets weren't actually cheaper despite more being together. Is that intentional? Also, With 6 sets, the shipping is over $100. Is it possible to combine things in such a way that I won't have >$100 in shipping costs?",
+    "id": "Comment-47600503"
+   },
+   {
+    "date": "2026-06-29",
+    "author": "Linda",
+    "reply": false,
+    "issue": true,
+    "text": "I see that in addition to shipping, value-added taxes will be charged later. In light of the ridiculous tariff situation for shipping to the US, can you give an idea of what the amount might be?",
+    "id": "Comment-47588062"
+   },
+   {
+    "date": "2026-06-26",
+    "author": "Rachel Hinkley",
+    "reply": false,
+    "issue": true,
+    "text": "Surely there will be a way to get shipping costs down with how many backers you have, especially in the US. I am hoping for an update before the end of the campaign announcing lower shipping costs. I hate to be paying ~$50 in shipping...",
+    "id": "Comment-47574534"
+   },
+   {
+    "date": "2026-06-25",
+    "author": "JB",
+    "reply": false,
+    "issue": true,
+    "text": "And by the way, for 2 x the First 3 Days ONLY - 18-Piece Mixed Set, I have to agree with other backers here who stated that the shipping charges ($42-$44!) are ridiculously high! I hope these charges get readjusted to something more realistic.",
+    "id": "Comment-47569494"
+   },
+   {
+    "date": "2026-06-25",
+    "author": "Dylan",
+    "reply": false,
+    "issue": true,
+    "text": "Can anyone share the estimated shipping cost for the 18 piece set to a US address is? Kickstarter loves to insist I'm a Canadian and I can never figure out how to fix it..",
+    "id": "Comment-47567818"
+   },
+   {
+    "date": "2026-06-25",
+    "author": "Priscilla B",
+    "reply": false,
+    "issue": true,
+    "text": "I currently have the 3 day special backed with a delivery for the USA. Am I able to change this later to Canada once shipping costs are more finalized for international shipping?",
+    "id": "Comment-47566868"
+   },
+   {
+    "date": "2026-06-25",
+    "author": "Henry",
+    "reply": false,
+    "issue": true,
+    "text": "I've gotten great use out of my Misen dutch oven and various pots and pans over the years so this is very exciting! I've backed a bunch of different sizes (mostly small), but the shipping looks like it'll be a killer, especially when you factor in VAT",
+    "id": "Comment-47566624"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Val Darsy",
+    "reply": true,
+    "issue": true,
+    "text": "I agree with you, if the shipping cost don't change by the end of the campaign I will also cancel my pledge...this is just insane and completely unreal",
+    "id": "Comment-47559018"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Val Darsy",
+    "reply": true,
+    "issue": true,
+    "text": "I think they will sadly lose a lot of pledge because of the shipping cost...",
+    "id": "Comment-47559030"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Val Darsy",
+    "reply": false,
+    "issue": true,
+    "text": "OMG!!! Shipping is nonsense!!! 94$ in Canada!!! For stacking product??? This is almost impossible? Could you please offer a slower shipping option? I never paid that much for big parcels from Kickstarter or anywhere else!!!",
+    "id": "Comment-47554531"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Robert Porter",
+    "reply": false,
+    "issue": true,
+    "text": "Your shipping costs are nuts. I've backed for now, will cancel if that's not addressed.",
+    "id": "Comment-47553530"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Jason Dunn",
+    "reply": true,
+    "issue": true,
+    "text": "I wasn't aware of the Urban Green brand before now, so this is very interesting to compare given the high shipping cost of the Misen products. 🤔 They seem very similar, if not identical, including the microwave-safe option.",
+    "id": "Comment-47553120"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "clifford",
+    "reply": true,
+    "issue": true,
+    "text": "Yers I agree and glad you noticed the high shipping cost as well.",
+    "id": "Comment-47553365"
+   },
+   {
+    "date": "2026-06-23",
+    "author": "Matt B",
+    "reply": false,
+    "issue": true,
+    "text": "Well done on this one. You guys continue to make some of the most practical and innovative products in the home kitchen space. Will you all have the option to purchase replacement lids at some point? With these being glass inserts (and two toddler boys at home), I think I might eventually need to order replacement or backup lids.",
+    "id": "Comment-47552633"
+   },
+   {
+    "date": "2026-06-22",
+    "author": "Jennifer D",
+    "reply": false,
+    "issue": true,
+    "text": "Backed, but I’d love to see an add-on option for a small and medium combo of some number. I don’t need additional larges, but it didn’t make sense to add-on the smalls and mediums separately. Also, I sincerely hope shipping prices come down. I locked in the early bird pricing but shipping is giving me serious pause.",
+    "id": "Comment-47551647"
+   },
+   {
+    "date": "2026-06-22",
+    "author": "Flaoua",
+    "reply": false,
+    "issue": true,
+    "text": "I love you guys but those shipping costs are insane :(",
+    "id": "Comment-47551062"
+   },
+   {
+    "date": "2026-06-22",
+    "author": "Josh Wardell",
+    "reply": false,
+    "issue": true,
+    "text": "You got me again, Misen. Thanks for the never ending kitchen innovation!",
+    "id": "Comment-47551057"
+   },
+   {
+    "date": "2026-06-22",
+    "author": "Martin Žák",
+    "reply": false,
+    "issue": true,
+    "text": "The containers looks awesome. Just shipping is dark stain on otherwise bright picture. Word steep doesnt even come close to describe shipping. My wife can never know.",
+    "id": "Comment-47551045"
+   }
+  ]
+ }
+}
